@@ -12,7 +12,7 @@ WebAssembly. All computations run on the computer of the visitor; sessions and s
 ## Requirements
 
 - A recent browser with WebGL 2 and WebAssembly exception handling, and a window at least 1000 pixels wide.
-- The first visit loads about 33 MB before the window opens, and further data in the background. Later visits start from the files kept
+- The first visit loads about 17 MB before the window opens, and further data in the background. Later visits start from the files kept
   in the browser.
 
 ## Differences from the desktop version
@@ -21,7 +21,7 @@ WebAssembly. All computations run on the computer of the visitor; sessions and s
   requests from web pages. The bodies, orbits and trajectories contained in Halo are available.
 - ESA's detailed spacecraft models may not be redistributed; simplified models are shown for these spacecraft.
 - Animations are saved as GIF, not as MP4.
-- Computations use one processor core and take longer than on the desktop.
+- Where a browser does not allow shared memory, as in some private windows, computations use one processor core and take longer.
 
 ## Licence
 
