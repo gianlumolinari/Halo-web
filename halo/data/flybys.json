@@ -1,0 +1,271 @@
+{
+ "about": "For each one: the spacecraft about the planet at the closest point, from JPL Horizons (Voyager 2: NAIF kernel), and\nfrom it the hyperbola there (v_inf, altitude, direction of B); the planet about the Sun from DE440; and the orbit\nabout the Sun that the spacecraft really had some weeks before and after, to compare the result of the lesson with.",
+ "flybys": {
+  "voyager2-jupiter": {
+   "name": "Voyager 2 at Jupiter, 1979",
+   "planet": "JUPITER",
+   "utc": "1979-07-09 22:29",
+   "why": "on to Saturn",
+   "r_planet": [
+    -588909560.026,
+    537539687.971,
+    10982291.298
+   ],
+   "v_planet": [
+    -8.971243597,
+    -9.054095898,
+    0.23823101
+   ],
+   "vinf_in": [
+    -0.489200713,
+    7.565661956,
+    -0.744971401
+   ],
+   "altitude": 650181.032,
+   "theta_deg": 4.030573,
+   "real": {
+    "before": {
+     "days": -300,
+     "a_au": 3.6392542015066707,
+     "e": 0.724787486766765,
+     "i_deg": 4.842835082842907
+    },
+    "after": {
+     "days": 300,
+     "a_au": -17.152846125088313,
+     "e": 1.2934661268932162,
+     "i_deg": 2.553186186908733
+    }
+   },
+   "source": "NAIF kernels of Voyager 2"
+  },
+  "ulysses-jupiter": {
+   "name": "Ulysses at Jupiter, 1992",
+   "planet": "JUPITER",
+   "utc": "1992-02-08 12:01",
+   "why": "out of the ecliptic, over the poles of the Sun",
+   "r_planet": [
+    -749624315.736,
+    299794537.537,
+    15547485.859
+   ],
+   "v_planet": [
+    -5.023956419,
+    -11.536431508,
+    0.160249696
+   ],
+   "vinf_in": [
+    -10.011357457,
+    9.331969843,
+    -0.116257205
+   ],
+   "altitude": 378950.876,
+   "theta_deg": 217.790923,
+   "real": {
+    "before": {
+     "days": -300,
+     "a_au": 9.022104863499239,
+     "e": 0.8896409491346351,
+     "i_deg": 1.9976661741643256
+    },
+    "after": {
+     "days": 300,
+     "a_au": 3.3723303782154157,
+     "e": 0.6023173765941723,
+     "i_deg": 79.2018763962691
+    }
+   },
+   "source": "JPL Horizons, target -55; planet: DE440"
+  },
+  "galileo-earth": {
+   "name": "Galileo at the Earth, 1990",
+   "planet": "EARTH",
+   "utc": "1990-12-08 20:34",
+   "why": "a larger orbit, towards a second flyby two years later",
+   "r_planet": [
+    34089335.746,
+    143355093.745,
+    3465.822
+   ],
+   "v_planet": [
+    -29.461211958,
+    6.790030595,
+    0.000917971
+   ],
+   "vinf_in": [
+    -0.482725246,
+    -8.774353397,
+    1.693557407
+   ],
+   "altitude": 956.053,
+   "theta_deg": 216.45558,
+   "real": {
+    "before": {
+     "days": -30,
+     "a_au": 0.9883865279346344,
+     "e": 0.2946760009066053,
+     "i_deg": 3.390135264387312
+    },
+    "after": {
+     "days": 30,
+     "a_au": 1.5881184320099322,
+     "e": 0.4303467987861076,
+     "i_deg": 4.542428776697969
+    }
+   },
+   "source": "JPL Horizons, target -77; planet: DE440"
+  },
+  "cassini-earth": {
+   "name": "Cassini at the Earth, 1999",
+   "planet": "EARTH",
+   "utc": "1999-08-18 03:28",
+   "why": "on to Jupiter and Saturn",
+   "r_planet": [
+    123731308.788,
+    -87330062.538,
+    -735.011
+   ],
+   "v_planet": [
+    16.684476591,
+    24.233336286,
+    1.6355e-05
+   ],
+   "vinf_in": [
+    14.064915906,
+    -7.631410322,
+    -0.592279931
+   ],
+   "altitude": 1171.494,
+   "theta_deg": 1.067047,
+   "real": {
+    "before": {
+     "days": -30,
+     "a_au": 1.6636833034852314,
+     "e": 0.5666076281904427,
+     "i_deg": 1.1077814207867347
+    },
+    "after": {
+     "days": 30,
+     "a_au": 4.012700459136795,
+     "e": 0.7844561255982878,
+     "i_deg": 0.7135687458447699
+    }
+   },
+   "source": "JPL Horizons, target -82; planet: DE440"
+  },
+  "juno-earth": {
+   "name": "Juno at the Earth, 2013",
+   "planet": "EARTH",
+   "utc": "2013-10-09 19:21",
+   "why": "on to Jupiter",
+   "r_planet": [
+    143273026.892,
+    42365112.719,
+    -1726.711
+   ],
+   "v_planet": [
+    -8.943089699,
+    28.457522264,
+    -0.001759931
+   ],
+   "vinf_in": [
+    8.210970467,
+    6.365501621,
+    0.013044551
+   ],
+   "altitude": 554.357,
+   "theta_deg": 26.494698,
+   "real": {
+    "before": {
+     "days": -30,
+     "a_au": 1.575009252516519,
+     "e": 0.44033145393661743,
+     "i_deg": 0.014388419756719307
+    },
+    "after": {
+     "days": 30,
+     "a_au": 3.2119207128168705,
+     "e": 0.6944426798038191,
+     "i_deg": 4.520406734926025
+    }
+   },
+   "source": "JPL Horizons, target -61; planet: DE440"
+  },
+  "rosetta-mars": {
+   "name": "Rosetta at Mars, 2007",
+   "planet": "MARS",
+   "utc": "2007-02-25 01:44",
+   "why": "back to the Earth for the next flyby",
+   "r_planet": [
+    18549330.866,
+    -215365566.545,
+    -4967705.558
+   ],
+   "v_planet": [
+    25.05530362,
+    4.159274695,
+    -0.528287451
+   ],
+   "vinf_in": [
+    -1.408938765,
+    -8.676046762,
+    0.580410097
+   ],
+   "altitude": 253.809,
+   "theta_deg": 196.904956,
+   "real": {
+    "before": {
+     "days": -30,
+     "a_au": 1.3688999363652055,
+     "e": 0.27639572867113016,
+     "i_deg": 1.4093333750665735
+    },
+    "after": {
+     "days": 30,
+     "a_au": 1.1849078985939012,
+     "e": 0.3378794544321603,
+     "i_deg": 1.8973297099482211
+    }
+   },
+   "source": "JPL Horizons, target -226; planet: DE440"
+  },
+  "solo-venus": {
+   "name": "Solar Orbiter at Venus, 2025",
+   "planet": "VENUS",
+   "utc": "2025-02-18 20:48",
+   "why": "a tilted orbit, to see the poles of the Sun",
+   "r_planet": [
+    -69095076.597,
+    82167688.286,
+    5115278.338
+   ],
+   "v_planet": [
+    -26.925944224,
+    -22.727828027,
+    1.241492594
+   ],
+   "vinf_in": [
+    16.36954352,
+    -7.762321184,
+    -3.544482475
+   ],
+   "altitude": 377.834,
+   "theta_deg": 288.142146,
+   "real": {
+    "before": {
+     "days": -30,
+     "a_au": 0.6233963551295951,
+     "e": 0.5305574044044714,
+     "i_deg": 4.149146210342676
+    },
+    "after": {
+     "days": 30,
+     "a_au": 0.5971236270620738,
+     "e": 0.5072974919774442,
+     "i_deg": 12.614406760790276
+    }
+   },
+   "source": "JPL Horizons, target -144; planet: DE440"
+  }
+ }
+}

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="148.167mm" height="70.5556mm"
+ viewBox="0 0 420 200"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="none" stroke="#9fb0cc" stroke-opacity="1" stroke-dasharray="3.6,3.6" stroke-dashoffset="0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="32.4648,142.625 35.1353,138.357 37.9194,134.156 40.8154,130.023 43.8213,125.962 46.9352,121.975 50.1551,118.064 53.4789,114.233 56.9044,110.483 60.4294,106.818 64.0516,103.239 67.7686,99.7495 71.5781,96.3508 75.4776,93.0454 79.4644,89.8355 83.5361,86.7232 87.69,83.7105 91.9234,80.7994 96.2335,77.9918 100.618,75.2894 105.073,72.6941 109.596,70.2075 114.185,67.8313 118.835,65.5669 123.545,63.4159 128.312,61.3797 133.131,59.4596 138,57.6568 142.917,55.9724 147.876,54.4077 152.876,52.9636 157.914,51.6411 162.985,50.441 168.086,49.364 173.215,48.411 178.368,47.5824 183.541,46.8789 188.732,46.301 193.936,45.8489 199.151,45.5229 204.373,45.3234 209.598,45.2504 214.824,45.3039 220.046,45.484 225.262,45.7905 230.469,46.2232 235.661,46.7818 240.838,47.466 245.994,48.2754 251.126,49.2093 256.232,50.2672 261.308,51.4485 266.351,52.7522 271.357,54.1777 276.323,55.7239 281.246,57.3899 286.123,59.1745 290.95,61.0767 295.725,63.0952 300.444,65.2286 305.104,67.4756 309.702,69.8347 314.236,72.3044 318.702,74.8831 323.097,77.5691 327.418,80.3607 331.664,83.256 335.83,86.2532 339.915,89.3503 343.915,92.5453 347.828,95.8361 351.651,99.2206 355.383,102.697 359.02,106.262 362.56,109.914 366.001,113.651 369.34,117.47 372.576,121.368 375.707,125.344 378.729,129.394 381.642,133.516 384.444,137.707 387.132,141.964 389.705,146.286 392.161,150.668 394.499,155.108 396.717,159.604 398.813,164.151 400.787,168.748 402.637,173.392 " />
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="52,138 112,74 " />
+<polyline fill="none" vector-effect="none" points="112,74 196,49 " />
+<polyline fill="none" vector-effect="none" points="196,49 280,54 " />
+<polyline fill="none" vector-effect="none" points="280,54 352,96 " />
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="112,74 133.178,105.551 " />
+</g>
+
+<g fill="#ef6a5f" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="136.522,110.533 134.495,101.054 128.517,105.067 " />
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="280,54 265.235,89.0142 " />
+</g>
+
+<g fill="#ef6a5f" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="262.904,94.5428 269.718,87.6487 263.084,84.8511 " />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="52" cy="138" r="4.5"/>
+</g>
+
+<g fill="#ef6a5f" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="112" cy="74" r="3.2"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="196" cy="49" r="4.5"/>
+</g>
+
+<g fill="#ef6a5f" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="280" cy="54" r="3.2"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="352" cy="96" r="4.5"/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#ffffff" stroke-opacity="1" stroke-width="0.2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="nonzero" d="M65.8496,150.24 L65.8496,149.554 L66.7798,149.554 L66.7798,147.135 C66.3186,147.513 65.8109,147.702 65.2569,147.702 C64.6761,147.702 64.1734,147.567 63.7487,147.297 C63.3254,147.026 63.0027,146.655 62.7805,146.186 C62.5597,145.715 62.4493,145.194 62.4493,144.623 C62.4493,144.047 62.5667,143.524 62.8016,143.051 C63.0364,142.579 63.3767,142.209 63.8225,141.944 C64.2683,141.678 64.7858,141.545 65.375,141.545 C65.7097,141.545 66.0282,141.629 66.3305,141.798 C66.6343,141.967 66.8825,142.19 67.0752,142.467 L67.7607,141.545 L68.3745,141.545 L68.3745,149.554 L69.3048,149.554 L69.3048,150.24 L65.8496,150.24 Z M65.375,147.16 C65.7041,147.16 65.9959,147.058 66.2504,146.854 C66.5063,146.65 66.7088,146.387 66.8579,146.065 L66.8579,143.462 C66.7566,143.094 66.5942,142.782 66.3706,142.528 C66.147,142.272 65.8658,142.144 65.5269,142.144 C65.202,142.144 64.9405,142.285 64.7422,142.566 C64.5439,142.847 64.4082,143.178 64.3351,143.559 C64.2634,143.939 64.2275,144.294 64.2275,144.623 C64.2275,145.198 64.3119,145.764 64.4806,146.323 C64.6508,146.881 64.9489,147.16 65.375,147.16 Z M72.0156,149.855 C71.2439,149.855 70.7187,149.538 70.4401,148.903 C70.1616,148.267 70.0223,147.511 70.0223,146.633 C70.0223,146.086 70.072,145.571 70.1714,145.089 C70.2718,144.606 70.4702,144.196 70.7665,143.859 C71.0637,143.521 71.4801,143.353 72.0156,143.353 C72.431,143.353 72.7706,143.454 73.0345,143.658 C73.2993,143.861 73.501,144.123 73.6398,144.445 C73.7786,144.766 73.8731,145.111 73.9233,145.479 C73.9745,145.846 74.0001,146.231 74.0001,146.633 C74.0001,147.175 73.9499,147.682 73.8495,148.154 C73.7501,148.627 73.5542,149.028 73.2618,149.359 C72.9695,149.69 72.5541,149.855 72.0156,149.855 Z M72.0156,149.61 C72.3661,149.61 72.6274,149.431 72.7997,149.071 C72.9719,148.711 73.0783,148.312 73.1186,147.875 C73.159,147.438 73.1792,146.974 73.1792,146.481 C73.1792,146.008 73.159,145.571 73.1186,145.172 C73.0783,144.771 72.9724,144.409 72.8012,144.085 C72.6309,143.76 72.369,143.598 72.0156,143.598 C71.6593,143.598 71.395,143.761 71.2227,144.088 C71.0504,144.414 70.9441,144.776 70.9038,145.175 C70.8634,145.572 70.8432,146.008 70.8432,146.481 C70.8432,146.832 70.8516,147.163 70.8683,147.474 C70.8861,147.785 70.9318,148.106 71.0057,148.436 C71.0795,148.767 71.1986,149.046 71.363,149.272 C71.5274,149.497 71.7449,149.61 72.0156,149.61 Z "/>
+<path vector-effect="none" fill-rule="nonzero" d="M193.235,39.2398 L193.235,38.5543 L194.165,38.5543 L194.165,36.1348 C193.704,36.5131 193.196,36.7023 192.642,36.7023 C192.061,36.7023 191.558,36.5673 191.134,36.2973 C190.71,36.0259 190.388,35.6553 190.165,35.1856 C189.945,34.7145 189.834,34.1935 189.834,33.6226 C189.834,33.0474 189.952,32.5236 190.187,32.0511 C190.421,31.5786 190.762,31.2095 191.207,30.9437 C191.653,30.6779 192.171,30.545 192.76,30.545 C193.095,30.545 193.413,30.6294 193.716,30.7981 C194.019,30.9669 194.267,31.1898 194.46,31.4668 L195.146,30.545 L195.76,30.545 L195.76,38.5543 L196.69,38.5543 L196.69,39.2398 L193.235,39.2398 Z M192.76,36.1602 C193.089,36.1602 193.381,36.0582 193.635,35.8543 C193.891,35.6504 194.094,35.3874 194.243,35.0654 L194.243,32.4624 C194.142,32.094 193.979,31.7825 193.756,31.528 C193.532,31.272 193.251,31.1441 192.912,31.1441 C192.587,31.1441 192.325,31.2847 192.127,31.5659 C191.929,31.8472 191.793,32.1784 191.72,32.5595 C191.648,32.9391 191.612,33.2935 191.612,33.6226 C191.612,34.1977 191.697,34.7645 191.866,35.3227 C192.036,35.881 192.334,36.1602 192.76,36.1602 Z M197.915,38.6471 L197.915,38.3149 C198.703,38.3149 199.096,38.215 199.096,38.0151 L199.096,33.0539 C198.771,33.2114 198.358,33.2901 197.859,33.2901 L197.859,32.9579 C198.632,32.9579 199.215,32.7561 199.609,32.3525 L199.742,32.3525 C199.763,32.3525 199.784,32.3614 199.804,32.3791 C199.824,32.3958 199.835,32.415 199.835,32.4367 L199.835,38.0151 C199.835,38.215 200.228,38.3149 201.016,38.3149 L201.016,38.6471 L197.915,38.6471 Z "/>
+<path vector-effect="none" fill-rule="nonzero" d="M365.85,94.2398 L365.85,93.5543 L366.78,93.5543 L366.78,91.1348 C366.319,91.5131 365.811,91.7023 365.257,91.7023 C364.676,91.7023 364.173,91.5673 363.749,91.2973 C363.325,91.0259 363.003,90.6553 362.78,90.1856 C362.56,89.7145 362.449,89.1935 362.449,88.6226 C362.449,88.0474 362.567,87.5236 362.802,87.0511 C363.036,86.5786 363.377,86.2095 363.822,85.9437 C364.268,85.6779 364.786,85.545 365.375,85.545 C365.71,85.545 366.028,85.6294 366.331,85.7981 C366.634,85.9669 366.882,86.1898 367.075,86.4668 L367.761,85.545 L368.375,85.545 L368.375,93.5543 L369.305,93.5543 L369.305,94.2398 L365.85,94.2398 Z M365.375,91.1602 C365.704,91.1602 365.996,91.0582 366.25,90.8543 C366.506,90.6504 366.709,90.3874 366.858,90.0654 L366.858,87.4624 C366.757,87.094 366.594,86.7825 366.371,86.528 C366.147,86.272 365.866,86.1441 365.527,86.1441 C365.202,86.1441 364.94,86.2847 364.742,86.5659 C364.544,86.8472 364.408,87.1784 364.335,87.5595 C364.263,87.9391 364.228,88.2935 364.228,88.6226 C364.228,89.1977 364.312,89.7645 364.481,90.3227 C364.651,90.881 364.949,91.1602 365.375,91.1602 Z M370.124,93.6471 L370.124,93.3931 C370.124,93.3774 370.13,93.3607 370.142,93.3429 L371.61,91.7187 C371.831,91.4785 372.011,91.2772 372.149,91.1148 C372.287,90.9514 372.424,90.7634 372.559,90.5508 C372.695,90.3381 372.802,90.1221 372.881,89.9025 C372.96,89.683 372.999,89.4502 372.999,89.2041 C372.999,88.9452 372.951,88.6982 372.856,88.4629 C372.76,88.2276 372.618,88.0391 372.429,87.8974 C372.24,87.7556 372.012,87.6847 371.744,87.6847 C371.47,87.6847 371.224,87.7674 371.006,87.9328 C370.787,88.0972 370.633,88.3098 370.543,88.5707 C370.568,88.5648 370.602,88.5618 370.645,88.5618 C370.787,88.5618 370.908,88.6096 371.007,88.705 C371.108,88.8005 371.158,88.9236 371.158,89.0742 C371.158,89.2189 371.108,89.3414 371.007,89.4419 C370.908,89.5413 370.787,89.591 370.645,89.591 C370.498,89.591 370.374,89.5398 370.273,89.4374 C370.174,89.3341 370.124,89.213 370.124,89.0742 C370.124,88.837 370.168,88.615 370.257,88.4083 C370.347,88.2006 370.475,88.016 370.642,87.8545 C370.811,87.6921 371,87.5681 371.211,87.4825 C371.422,87.3958 371.645,87.3525 371.881,87.3525 C372.242,87.3525 372.577,87.4288 372.887,87.5814 C373.198,87.734 373.444,87.9495 373.625,88.2281 C373.807,88.5057 373.898,88.831 373.898,89.2041 C373.898,89.4778 373.838,89.7377 373.718,89.9838 C373.598,90.2298 373.444,90.4538 373.256,90.6556 C373.069,90.8564 372.829,91.0848 372.537,91.3407 C372.244,91.5957 372.053,91.766 371.961,91.8516 L370.89,92.8808 L371.799,92.8808 C372.244,92.8808 372.618,92.8773 372.918,92.8704 C373.218,92.8626 373.377,92.8507 373.395,92.835 C373.469,92.7553 373.544,92.4644 373.622,91.9623 L373.898,91.9623 L373.631,93.6471 L370.124,93.6471 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#3d8bff" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#3d8bff" fill-opacity="1" stroke="none" xml:space="preserve" x="22.8281" y="95.96" font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+ >drift, h/2</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#ef6a5f" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#ef6a5f" fill-opacity="1" stroke="none" xml:space="preserve" x="146" y="117.96" font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+ >kick, h</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#3d8bff" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#3d8bff" fill-opacity="1" stroke="none" xml:space="preserve" x="112.828" y="51.96" font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+ >drift, h/2</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#9fb0cc" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#9fb0cc" fill-opacity="1" stroke="none" xml:space="preserve" x="75.4375" y="163.96" font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+ >kick: change of velocity; drift: change of position</text>
+</g>
+</g>
+</svg>

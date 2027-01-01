@@ -1,0 +1,5295 @@
+{
+ "created": "2026-12-23",
+ "targets": {
+  "venus": {
+   "preset": {
+    "launch": [
+     10227.0,
+     11322.75
+    ],
+    "tof": [
+     [
+      80.0,
+      220.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Orbit insertion",
+    "vinf_max": 4.0,
+    "x": [
+     10889.9271604,
+     0.845043438501,
+     0.586997833294,
+     2.81042215643,
+     0.699982929068,
+     160.732335643
+    ],
+    "rp": 6657,
+    "ecc": 0.9
+   },
+   "found": {
+    "launch": "2029-10-24",
+    "arrival": "2030-04-03",
+    "tof_days": 161,
+    "c3": 7.9,
+    "dv_kms": 1.367,
+    "arrival_vinf": 4.83
+   }
+  },
+  "mars": {
+   "preset": {
+    "launch": [
+     10227.0,
+     11322.75
+    ],
+    "tof": [
+     [
+      150.0,
+      380.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Orbit insertion",
+    "vinf_max": 4.0,
+    "x": [
+     10554.3657625,
+     0.471190920416,
+     0.273634363988,
+     3.01736767256,
+     0.286155700144,
+     300.49251577
+    ],
+    "rp": 3736,
+    "ecc": 0.9
+   },
+   "found": {
+    "launch": "2028-11-23",
+    "arrival": "2029-09-19",
+    "tof_days": 300,
+    "c3": 9.1,
+    "dv_kms": 0.967,
+    "arrival_vinf": 2.97
+   }
+  },
+  "jupiter": {
+   "preset": {
+    "launch": [
+     10256.325129286059,
+     10346.325129286059
+    ],
+    "tof": [
+     [
+      162.0,
+      220.0
+     ],
+     [
+      442.0,
+      600.0
+     ],
+     [
+      786.0,
+      1065.0
+     ]
+    ],
+    "flybys": [
+     "Venus",
+     "Earth"
+    ],
+    "arrival": "Orbit insertion",
+    "vinf_max": 4.0,
+    "x": [
+     10309.4083154,
+     0.314776316154,
+     0.495798872286,
+     3.40762235209,
+     0.0199546094134,
+     186.012981691,
+     -1.90686620825,
+     1.25994260043,
+     0.524351872095,
+     521.05149396,
+     -1.67083078718,
+     1.1,
+     0.001,
+     995.81130568
+    ],
+    "rp": 857904,
+    "ecc": 0.95
+   },
+   "found": {
+    "launch": "2028-03-23",
+    "arrival": "2032-11-20",
+    "tof_days": 1703,
+    "c3": 11.61,
+    "dv_kms": 2.112,
+    "arrival_vinf": 6.06
+   }
+  },
+  "saturn": {
+   "preset": {
+    "launch": [
+     12077.750104442988,
+     12167.750104442988
+    ],
+    "tof": [
+     [
+      151.0,
+      205.0
+     ],
+     [
+      275.0,
+      374.0
+     ],
+     [
+      620.0,
+      841.0
+     ],
+     [
+      872.0,
+      1181.0
+     ],
+     [
+      952.0,
+      1290.0
+     ]
+    ],
+    "flybys": [
+     "Venus",
+     "Earth",
+     "Earth",
+     "Jupiter"
+    ],
+    "arrival": "Orbit insertion",
+    "vinf_max": 4.5,
+    "x": [
+     12135.8401352,
+     0.2477267792,
+     0.536009778227,
+     4.16289024139,
+     0.00100382031796,
+     168.567200979,
+     -1.90836716546,
+     1.63188033402,
+     0.00151749478977,
+     325.372345177,
+     -1.38915175517,
+     1.93829045936,
+     0.0662985714232,
+     730.508991472,
+     -1.3182630251,
+     1.40156782186,
+     0.179874588752,
+     1120.9028501,
+     -4.48125284184,
+     8.14597578635,
+     0.001,
+     1233.21001951
+    ],
+    "rp": 180804,
+    "ecc": 0.9
+   },
+   "found": {
+    "launch": "2033-03-23",
+    "arrival": "2043-01-09",
+    "tof_days": 3579,
+    "c3": 17.33,
+    "dv_kms": 1.665,
+    "arrival_vinf": 5.46
+   }
+  },
+  "mercury": {
+   "preset": {
+    "launch": [
+     11459.660538097236,
+     11549.660538097236
+    ],
+    "tof": [
+     [
+      155.0,
+      211.0
+     ],
+     [
+      190.0,
+      259.0
+     ],
+     [
+      67.0,
+      92.0
+     ]
+    ],
+    "flybys": [
+     "Venus",
+     "Venus"
+    ],
+    "arrival": "Orbit insertion",
+    "vinf_max": 4.5,
+    "x": [
+     11518.4001919,
+     0.575433844977,
+     0.666070767732,
+     4.11077726159,
+     0.0410228479637,
+     173.025454557,
+     2.88401553908,
+     1.1,
+     0.084953204148,
+     224.700886963,
+     1.58677666461,
+     1.10651072635,
+     0.653197036382,
+     77.1374997302
+    ],
+    "rp": 2685,
+    "ecc": 0.9
+   },
+   "found": {
+    "launch": "2031-07-15",
+    "arrival": "2032-11-01",
+    "tof_days": 475,
+    "c3": 16.9,
+    "dv_kms": 3.791,
+    "arrival_vinf": 6.59
+   }
+  },
+  "uranus": {
+   "preset": {
+    "launch": [
+     11469.560194994181,
+     11559.560194994181
+    ],
+    "tof": [
+     [
+      147.0,
+      200.0
+     ],
+     [
+      442.0,
+      599.0
+     ],
+     [
+      747.0,
+      1012.0
+     ],
+     [
+      3824.0,
+      5175.0
+     ]
+    ],
+    "flybys": [
+     "Venus",
+     "Earth",
+     "Jupiter"
+    ],
+    "arrival": "Orbit insertion",
+    "vinf_max": 4.5,
+    "x": [
+     11524.6514768,
+     0.573809223245,
+     0.657152720649,
+     3.98135507429,
+     0.0880613636073,
+     169.451342033,
+     -1.81420853281,
+     1.51296508142,
+     0.33927203567,
+     518.519663799,
+     4.77846783519,
+     1.1,
+     0.144533259454,
+     926.301035735,
+     3.46090409296,
+     10.1080039395,
+     0.0153552903837,
+     4526.55978445
+    ],
+    "rp": 51118,
+    "ecc": 0.9
+   },
+   "found": {
+    "launch": "2031-07-21",
+    "arrival": "2048-05-13",
+    "tof_days": 6141,
+    "c3": 15.85,
+    "dv_kms": 2.965,
+    "arrival_vinf": 3.84
+   }
+  },
+  "neptune": {
+   "preset": {
+    "launch": [
+     10843.202407404548,
+     10933.202407404548
+    ],
+    "tof": [
+     [
+      130.0,
+      177.0
+     ],
+     [
+      255.0,
+      346.0
+     ],
+     [
+      622.0,
+      842.0
+     ],
+     [
+      5524.0,
+      7475.0
+     ]
+    ],
+    "flybys": [
+     "Venus",
+     "Earth",
+     "Jupiter"
+    ],
+    "arrival": "Orbit insertion",
+    "vinf_max": 4.5,
+    "x": [
+     10878.0321478,
+     0.836345539079,
+     0.769274521754,
+     3.25675387862,
+     0.418151053911,
+     160.229841891,
+     -1.76744593066,
+     3.9051857336,
+     0.360628210803,
+     298.880602967,
+     4.6489402768,
+     1.1,
+     0.0505244212195,
+     743.551357987,
+     -1.59485989592,
+     19.6443165588,
+     0.201711936946,
+     7386.84299527
+    ],
+    "rp": 37146,
+    "ecc": 0.9
+   },
+   "found": {
+    "launch": "2029-10-13",
+    "arrival": "2053-04-19",
+    "tof_days": 8590,
+    "c3": 10.61,
+    "dv_kms": 3.141,
+    "arrival_vinf": 4.38
+   }
+  },
+  "bennu": {
+   "neo": true,
+   "query": "101955",
+   "preset": {
+    "launch": [
+     11172.0,
+     11292.0
+    ],
+    "tof": [
+     [
+      570.0,
+      1070.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 6.0,
+    "x": [
+     11232.7795702,
+     0.462674072877,
+     0.180799960545,
+     4.9841116575,
+     0.680650916284,
+     809.43081294
+    ]
+   },
+   "found": {
+    "launch": "2030-10-02",
+    "arrival": "2032-12-20",
+    "tof_days": 809,
+    "c3": 24.84,
+    "dv_kms": 0.577,
+    "arrival_vinf": 0.52
+   }
+  },
+  "ryugu": {
+   "neo": true,
+   "query": "162173",
+   "preset": {
+    "launch": [
+     12332.0,
+     12452.0
+    ],
+    "tof": [
+     [
+      620.0,
+      1140.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 5.5,
+    "x": [
+     12391.0715453,
+     0.586892015051,
+     0.860088133973,
+     4.54090962531,
+     0.686513984877,
+     893.903378553
+    ]
+   },
+   "found": {
+    "launch": "2033-12-04",
+    "arrival": "2036-05-15",
+    "tof_days": 894,
+    "c3": 20.62,
+    "dv_kms": 0.068,
+    "arrival_vinf": 0.05
+   }
+  },
+  "didymos": {
+   "neo": true,
+   "query": "65803",
+   "preset": {
+    "launch": [
+     13042.0,
+     13162.0
+    ],
+    "tof": [
+     [
+      390.0,
+      730.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 5.5,
+    "x": [
+     13101.5493297,
+     0.336285709909,
+     0.283425440466,
+     4.87984431535,
+     0.305593774924,
+     558.441153579
+    ]
+   },
+   "found": {
+    "launch": "2035-11-14",
+    "arrival": "2037-05-25",
+    "tof_days": 558,
+    "c3": 23.81,
+    "dv_kms": 1.423,
+    "arrival_vinf": 1.42
+   }
+  },
+  "itokawa": {
+   "neo": true,
+   "query": "25143",
+   "preset": {
+    "launch": [
+     13227.0,
+     13347.0
+    ],
+    "tof": [
+     [
+      130.0,
+      230.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 4.5,
+    "x": [
+     13288.0605449,
+     0.927101943022,
+     0.639412631018,
+     3.94538010687,
+     0.790005141547,
+     229.999730969
+    ]
+   },
+   "found": {
+    "launch": "2036-05-19",
+    "arrival": "2037-01-04",
+    "tof_days": 230,
+    "c3": 15.57,
+    "dv_kms": 0.521,
+    "arrival_vinf": 0.0
+   }
+  },
+  "eros": {
+   "neo": true,
+   "query": "433",
+   "preset": {
+    "launch": [
+     10197.0,
+     10317.0
+    ],
+    "tof": [
+     [
+      620.0,
+      1140.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 6.0,
+    "x": [
+     10251.5203736,
+     0.59620433553,
+     0.886520774174,
+     5.57807951098,
+     0.329034176607,
+     901.558240119
+    ]
+   },
+   "found": {
+    "launch": "2028-01-25",
+    "arrival": "2030-07-15",
+    "tof_days": 902,
+    "c3": 31.11,
+    "dv_kms": 1.466,
+    "arrival_vinf": 1.12
+   }
+  },
+  "apophis": {
+   "neo": true,
+   "query": "99942",
+   "preset": {
+    "launch": [
+     11027.0,
+     11147.0
+    ],
+    "tof": [
+     [
+      540.0,
+      1000.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 4.5,
+    "x": [
+     11090.6894796,
+     0.0417197909723,
+     0.312701687864,
+     3.36484216064,
+     0.417942901501,
+     771.796206962
+    ]
+   },
+   "found": {
+    "launch": "2030-05-13",
+    "arrival": "2032-06-23",
+    "tof_days": 772,
+    "c3": 11.32,
+    "dv_kms": 0.925,
+    "arrival_vinf": 0.77
+   }
+  },
+  "kamo'oalewa": {
+   "neo": true,
+   "query": "469219",
+   "preset": {
+    "launch": [
+     13247.0,
+     13367.0
+    ],
+    "tof": [
+     [
+      470.0,
+      870.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 5.5,
+    "x": [
+     13297.6254347,
+     0.204155347885,
+     0.930910473871,
+     4.31452271544,
+     0.711572638522,
+     703.608899387
+    ]
+   },
+   "found": {
+    "launch": "2036-05-28",
+    "arrival": "2038-05-02",
+    "tof_days": 704,
+    "c3": 18.62,
+    "dv_kms": 0.717,
+    "arrival_vinf": 0.44
+   }
+  },
+  "1998 ky26": {
+   "neo": true,
+   "query": "1998 KY26",
+   "preset": {
+    "launch": [
+     10347.0,
+     10467.0
+    ],
+    "tof": [
+     [
+      620.0,
+      1160.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 4.0,
+    "x": [
+     10408.5415496,
+     0.0740468418982,
+     0.641350554157,
+     3.15938135917,
+     0.578257878699,
+     889.546417475
+    ]
+   },
+   "found": {
+    "launch": "2028-06-30",
+    "arrival": "2030-12-07",
+    "tof_days": 890,
+    "c3": 9.98,
+    "dv_kms": 0.328,
+    "arrival_vinf": 0.33
+   }
+  },
+  "2008 ev5": {
+   "neo": true,
+   "query": "341843",
+   "preset": {
+    "launch": [
+     13262.0,
+     13382.0
+    ],
+    "tof": [
+     [
+      470.0,
+      870.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 4.5,
+    "x": [
+     13322.2978563,
+     0.884059177391,
+     0.995628986379,
+     3.87679993253,
+     0.58270993901,
+     673.571214246
+    ]
+   },
+   "found": {
+    "launch": "2036-06-22",
+    "arrival": "2038-04-26",
+    "tof_days": 674,
+    "c3": 15.03,
+    "dv_kms": 1.314,
+    "arrival_vinf": 1.31
+   }
+  },
+  "2000 sg344": {
+   "neo": true,
+   "query": "2000 SG344",
+   "preset": {
+    "launch": [
+     11157.0,
+     11277.0
+    ],
+    "tof": [
+     [
+      300.0,
+      560.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 2.0,
+    "x": [
+     11214.7285807,
+     0.518154313768,
+     0.523658270376,
+     1.25027784524,
+     0.457954560835,
+     473.408599754
+    ]
+   },
+   "found": {
+    "launch": "2030-09-14",
+    "arrival": "2032-01-01",
+    "tof_days": 473,
+    "c3": 1.56,
+    "dv_kms": 0.043,
+    "arrival_vinf": 0.04
+   }
+  },
+  "ceres": {
+   "key": "ceres",
+   "query": "1",
+   "name": "1 Ceres",
+   "fullname": "1 Ceres (A801 AA)",
+   "spkid": "20000001",
+   "des": "1",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.07969229514816586,
+    "a": 2.765552595034094,
+    "q": 2.545159361382861,
+    "i": 10.58802780183462,
+    "om": 80.24862682043221,
+    "w": 73.29421453021587,
+    "ma": 274.4193463761342,
+    "tp": 2461599.841466614,
+    "per": 1679.853119758983,
+    "n": 0.21430445064843,
+    "ad": 2.985945828685327,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "9520",
+   "phys": {
+    "H": "3.34",
+    "diameter": "939.4",
+    "rot_per": "9.074170",
+    "albedo": "0.090",
+    "GM": "62.6284"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000001.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.039,
+    "retrieved": "2026-12-22",
+    "sha256": "76ee2f9b9d793f206bc7f94020f02270bdeb9bb787ac6cbf46e513f83531e4a6",
+    "solution": {
+     "orbit_id": "48",
+     "soln_date": "2021-04-13 11:04:44",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "48",
+    "soln_date": "2021-04-13 11:04:44",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11602.0,
+     11722.0
+    ],
+    "tof": [
+     [
+      370.0,
+      690.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 7.0,
+    "x": [
+     11660.7556749,
+     0.447917541861,
+     0.506381806637,
+     6.34248575641,
+     0.110168039329,
+     532.283228796
+    ]
+   },
+   "found": {
+    "launch": "2031-12-04",
+    "arrival": "2033-05-20",
+    "tof_days": 532,
+    "c3": 40.23,
+    "dv_kms": 0.0,
+    "arrival_vinf": 6.2
+   }
+  },
+  "pluto": {
+   "key": "pluto",
+   "query": "134340",
+   "name": "134340 Pluto",
+   "fullname": "134340 Pluto (1930 BM)",
+   "spkid": "20134340",
+   "des": "134340",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.2518378778576892,
+    "a": 39.58862938517124,
+    "q": 29.61871297351516,
+    "i": 17.14771140999114,
+    "om": 110.2923840543057,
+    "w": 113.7090015158565,
+    "ma": 38.68366347318184,
+    "tp": 2447812.094159956,
+    "per": 90981.71647718345,
+    "n": 0.003956838955553025,
+    "ad": 49.55854579682732,
+    "epoch": 2457588.5
+   },
+   "condition_code": "None",
+   "data_arc": "31524",
+   "phys": {
+    "H": "-0.55",
+    "rot_per": "153.2935"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20134340.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "6b39ba943a949dc52419d9e451d63eb824993ccc3fb081706fd99790627a5606",
+    "solution": {
+     "orbit_id": "1",
+     "soln_date": null,
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "1",
+    "soln_date": null,
+    "epoch_jd": 2457588.5
+   },
+   "preset": {
+    "launch": [
+     14873.456608480552,
+     15053.456608480552
+    ],
+    "tof": [
+     [
+      550.0,
+      830.0
+     ],
+     [
+      7820.0,
+      11730.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     14963.4566085,
+     0.493219603924,
+     0.473955758073,
+     7.92065438474,
+     0.0445464855389,
+     693.465615056,
+     4.09123466458,
+     14.9238295144,
+     0.046607531781,
+     9778.21690566
+    ]
+   },
+   "found": {
+    "launch": "2040-12-19",
+    "arrival": "2069-08-21",
+    "tof_days": 10472,
+    "c3": 62.74,
+    "dv_kms": 1.435,
+    "arrival_vinf": 5.11
+   }
+  },
+  "67p": {
+   "key": "67p",
+   "query": "67P",
+   "name": "67P / Churyumov\u2013Gerasimenko",
+   "fullname": "67P/Churyumov-Gerasimenko",
+   "spkid": "1000012",
+   "des": "67P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.6409081308996354,
+    "a": 3.462249490129549,
+    "q": 1.243265640702404,
+    "i": 7.040294937543767,
+    "om": 50.13557377155012,
+    "w": 12.79824970228189,
+    "ma": 8.859927425218402,
+    "tp": 2457247.588657812,
+    "per": 2353.076067903661,
+    "n": 0.1529912291873851,
+    "ad": 5.681233339556694,
+    "epoch": 2457305.5
+   },
+   "condition_code": "0",
+   "data_arc": "6229",
+   "phys": {
+    "diameter": "3.4",
+    "rot_per": "12.76129",
+    "GM": "662.2e-9"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000012.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 1002,
+    "interpolation_km": 0.039,
+    "retrieved": "2026-12-22",
+    "sha256": "9c19018547b18abcbecf7c713705fdd1b38297461802b990203b1b6e079d1499",
+    "solution": {
+     "orbit_id": "K284/1",
+     "soln_date": "2026-09-04 10:25:07",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K284/1",
+    "soln_date": "2026-09-04 10:25:07",
+    "epoch_jd": 2457305.5
+   },
+   "preset": {
+    "launch": [
+     14182.0,
+     14302.0
+    ],
+    "tof": [
+     [
+      560.0,
+      1040.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 7.0,
+    "x": [
+     14182.0,
+     0.354403444642,
+     0.390081778196,
+     6.10687689525,
+     0.42940536409,
+     1000.25793998
+    ]
+   },
+   "found": {
+    "launch": "2038-10-30",
+    "arrival": "2041-07-26",
+    "tof_days": 1000,
+    "c3": 37.29,
+    "dv_kms": 4.585,
+    "arrival_vinf": 3.44
+   }
+  },
+  "vesta": {
+   "key": "vesta",
+   "query": "4",
+   "name": "4 Vesta",
+   "fullname": "4 Vesta (A807 FA)",
+   "spkid": "20000004",
+   "des": "4",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.09020374382834395,
+    "a": 2.361365965127599,
+    "q": 2.148361914524259,
+    "i": 7.143925545058711,
+    "om": 103.701293265032,
+    "w": 151.4686478221564,
+    "ma": 81.19015607686903,
+    "tp": 2460901.587379843,
+    "per": 1325.389042911101,
+    "n": 0.2716183613599909,
+    "ad": 2.574370015730939,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "25743",
+   "phys": {
+    "H": "3.25",
+    "diameter": "522.77",
+    "rot_per": "5.3421276322",
+    "albedo": "0.4228",
+    "GM": "17.2882844"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000004.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.039,
+    "retrieved": "2026-12-22",
+    "sha256": "fc24c809d9f0e4d30264bfc6a9600a727a000848dedf81724be9a3ee73cb79e3",
+    "solution": {
+     "orbit_id": "36",
+     "soln_date": "2021-04-13 11:15:57",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "36",
+    "soln_date": "2021-04-13 11:15:57",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11442.0,
+     11562.0
+    ],
+    "tof": [
+     [
+      920.0,
+      1700.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 7.0,
+    "x": [
+     11506.2300857,
+     0.0324527373446,
+     0.623412060098,
+     6.03347809824,
+     0.651759015909,
+     1295.11715428
+    ]
+   },
+   "found": {
+    "launch": "2031-07-03",
+    "arrival": "2035-01-18",
+    "tof_days": 1295,
+    "c3": 36.4,
+    "dv_kms": 4.185,
+    "arrival_vinf": 4.03
+   }
+  },
+  "psyche": {
+   "key": "psyche",
+   "query": "16",
+   "name": "16 Psyche",
+   "fullname": "16 Psyche (A852 FA)",
+   "spkid": "20000016",
+   "des": "16",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1349324738201893,
+    "a": 2.925720466462538,
+    "q": 2.53094576621639,
+    "i": 3.098749116151128,
+    "om": 149.9753859305033,
+    "w": 230.0326782748359,
+    "ma": 79.76939505329617,
+    "tp": 2460795.4753370755,
+    "per": 1827.87996016922,
+    "n": 0.1969494758105845,
+    "ad": 3.320495166708687,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "14782",
+   "phys": {
+    "H": "6.20",
+    "diameter": "222",
+    "rot_per": "4.196",
+    "albedo": "0.1203",
+    "GM": "1.601"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000016.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.039,
+    "retrieved": "2026-12-22",
+    "sha256": "eee24bc846bc976c5e7d40abb55018ff419db048bcd9a48edcd425630769e8e2",
+    "solution": {
+     "orbit_id": "92",
+     "soln_date": "2025-02-06 14:15:44",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "92",
+    "soln_date": "2025-02-06 14:15:44",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     13142.0,
+     13262.0
+    ],
+    "tof": [
+     [
+      920.0,
+      1720.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 6.5,
+    "x": [
+     13201.5995233,
+     0.6717708952,
+     0.507721865162,
+     5.9716039064,
+     0.510010993947,
+     1324.63307714
+    ]
+   },
+   "found": {
+    "launch": "2036-02-22",
+    "arrival": "2039-10-09",
+    "tof_days": 1325,
+    "c3": 35.66,
+    "dv_kms": 0.0,
+    "arrival_vinf": 6.0
+   }
+  },
+  "lutetia": {
+   "key": "lutetia",
+   "query": "21",
+   "name": "21 Lutetia",
+   "fullname": "21 Lutetia (A852 VA)",
+   "spkid": "20000021",
+   "des": "21",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1647703512177245,
+    "a": 2.434430742712361,
+    "q": 2.033308734220419,
+    "i": 3.064452891064415,
+    "om": 80.83855721319993,
+    "w": 249.8802780888828,
+    "ma": 298.7726414605465,
+    "tp": 2461436.4595641843,
+    "per": 1387.377230256674,
+    "n": 0.2594824191639628,
+    "ad": 2.835552751204303,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "58432",
+   "phys": {
+    "H": "7.48",
+    "diameter": "98",
+    "rot_per": "8.1655",
+    "albedo": "0.19",
+    "GM": "0.1134"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000021.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.04,
+    "retrieved": "2026-12-22",
+    "sha256": "7a0d2f2340163d19b912d823f9793cf910ccd53175c4b76626028c3070148aab",
+    "solution": {
+     "orbit_id": "146",
+     "soln_date": "2026-06-05 03:03:25",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "146",
+    "soln_date": "2026-06-05 03:03:25",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     14002.0,
+     14122.0
+    ],
+    "tof": [
+     [
+      240.0,
+      460.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 7.0,
+    "x": [
+     14060.5438001,
+     0.0230521437874,
+     0.512002544615,
+     6.08454494996,
+     0.742974888281,
+     460.0
+    ]
+   },
+   "found": {
+    "launch": "2038-06-30",
+    "arrival": "2039-10-03",
+    "tof_days": 460,
+    "c3": 37.02,
+    "dv_kms": 4.024,
+    "arrival_vinf": 0.5
+   }
+  },
+  "steins": {
+   "key": "steins",
+   "query": "2867",
+   "name": "2867 Steins",
+   "fullname": "2867 Steins (1969 VC)",
+   "spkid": "20002867",
+   "des": "2867",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1467867767199327,
+    "a": 2.363141776987294,
+    "q": 2.016263812611115,
+    "i": 9.9247485385748,
+    "om": 55.2936189517901,
+    "w": 251.4371219667194,
+    "ma": 275.4028858220599,
+    "tp": 2461512.307201517,
+    "per": 1326.884417237545,
+    "n": 0.2713122524639245,
+    "ad": 2.710019741363473,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "27165",
+   "phys": {
+    "H": "13.13",
+    "diameter": "5.160",
+    "rot_per": "6.049",
+    "albedo": "0.300"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20002867.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.04,
+    "retrieved": "2026-12-22",
+    "sha256": "b2254720bd23789eed9af41eda4e879e2157bef123e75f40608f01f28f666fd5",
+    "solution": {
+     "orbit_id": "97",
+     "soln_date": "2026-06-05 07:00:44",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "97",
+    "soln_date": "2026-06-05 07:00:44",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11937.0,
+     12057.0
+    ],
+    "tof": [
+     [
+      290.0,
+      550.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 6.0,
+    "x": [
+     11996.723023,
+     0.369307281113,
+     0.494612648787,
+     5.14548792687,
+     0.208533539376,
+     419.072304432
+    ]
+   },
+   "found": {
+    "launch": "2032-11-04",
+    "arrival": "2033-12-28",
+    "tof_days": 419,
+    "c3": 26.48,
+    "dv_kms": 0.0,
+    "arrival_vinf": 5.72
+   }
+  },
+  "kleopatra": {
+   "key": "kleopatra",
+   "query": "216",
+   "name": "216 Kleopatra",
+   "fullname": "216 Kleopatra (A880 GB)",
+   "spkid": "20000216",
+   "des": "216",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.2501676832686795,
+    "a": 2.795272753074668,
+    "q": 2.095985844333915,
+    "i": 13.11552664581115,
+    "om": 215.3098461839713,
+    "w": 179.7697642293943,
+    "ma": 259.8567076625492,
+    "tp": 2461675.347415156,
+    "per": 1707.00468764572,
+    "n": 0.2108957301672719,
+    "ad": 3.494559661815421,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "53319",
+   "phys": {
+    "H": "7.02",
+    "diameter": "122",
+    "rot_per": "5.385",
+    "albedo": "0.1164"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000216.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.04,
+    "retrieved": "2026-12-22",
+    "sha256": "2a7b24997f8b2c89ff47e6554ba3a1113ea3d27f8ca8dc2aa8a566c090d2bb67",
+    "solution": {
+     "orbit_id": "157",
+     "soln_date": "2026-06-05 03:18:06",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "157",
+    "soln_date": "2026-06-05 03:18:06",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11362.0,
+     11482.0
+    ],
+    "tof": [
+     [
+      290.0,
+      550.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 6.0,
+    "x": [
+     11426.6690474,
+     0.811365158635,
+     0.504420362923,
+     5.02353092684,
+     0.070415705811,
+     417.123825028
+    ]
+   },
+   "found": {
+    "launch": "2031-04-14",
+    "arrival": "2032-06-04",
+    "tof_days": 417,
+    "c3": 25.24,
+    "dv_kms": 0.0,
+    "arrival_vinf": 8.14
+   }
+  },
+  "toutatis": {
+   "key": "toutatis",
+   "query": "4179",
+   "name": "4179 Toutatis",
+   "fullname": "4179 Toutatis (1989 AC)",
+   "spkid": "20004179",
+   "des": "4179",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.6246302247178447,
+    "a": 2.543047155641573,
+    "q": 0.9545830393451017,
+    "i": 0.4480836624628189,
+    "om": 125.3654799655549,
+    "w": 277.8615384113277,
+    "ma": 125.5161576467994,
+    "tp": 2460684.0513076577,
+    "per": 1481.255742120098,
+    "n": 0.2430370325415499,
+    "ad": 4.131511271938045,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "33698",
+   "phys": {
+    "H": "15.29",
+    "diameter": "5.4",
+    "rot_per": "176.",
+    "albedo": "0.405"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20004179.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 1123,
+    "interpolation_km": 0.209,
+    "retrieved": "2026-12-22",
+    "sha256": "97d65c638ec7ea3a9ed2515a34ed99b0c6cfed5421c0c714b2db1c78ceadd695",
+    "solution": {
+     "orbit_id": "726",
+     "soln_date": "2026-06-16 11:32:22",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "726",
+    "soln_date": "2026-06-16 11:32:22",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     15592.0,
+     15712.0
+    ],
+    "tof": [
+     [
+      620.0,
+      1140.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 7.0,
+    "x": [
+     15650.8803237,
+     0.365949569649,
+     0.473965349488,
+     6.19479309167,
+     0.229410146227,
+     914.755919219
+    ]
+   },
+   "found": {
+    "launch": "2042-11-06",
+    "arrival": "2045-05-09",
+    "tof_days": 915,
+    "c3": 38.38,
+    "dv_kms": 1.991,
+    "arrival_vinf": 1.77
+   }
+  },
+  "geographos": {
+   "key": "geographos",
+   "query": "1620",
+   "name": "1620 Geographos",
+   "fullname": "1620 Geographos (1951 RA)",
+   "spkid": "20001620",
+   "des": "1620",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.3355177775755107,
+    "a": 1.245803622710128,
+    "q": 0.8278143599229059,
+    "i": 13.33675506034447,
+    "om": 337.134866299243,
+    "w": 277.0290683665343,
+    "ma": 354.6795027202439,
+    "tp": 2461208.0062415483,
+    "per": 507.8936827255546,
+    "n": 0.7088097612636178,
+    "ad": 1.66379288549735,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "27491",
+   "phys": {
+    "H": "15.27",
+    "diameter": "2.56",
+    "rot_per": "5.22204",
+    "albedo": "0.290"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20001620.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 1650,
+    "interpolation_km": 0.259,
+    "retrieved": "2026-12-22",
+    "sha256": "36ee7518fb0a6fd4b55ac096094b082772fec17b2ee70f950fc96cbd6f306170",
+    "solution": {
+     "orbit_id": "1004",
+     "soln_date": "2026-12-21 05:57:30",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "1004",
+    "soln_date": "2026-12-21 05:57:30",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11102.0,
+     11222.0
+    ],
+    "tof": [
+     [
+      450.0,
+      830.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 7.0,
+    "x": [
+     11169.6635936,
+     0.984764652241,
+     0.131446329538,
+     6.30452616264,
+     0.587421370415,
+     670.585409859
+    ]
+   },
+   "found": {
+    "launch": "2030-07-31",
+    "arrival": "2032-06-01",
+    "tof_days": 671,
+    "c3": 39.75,
+    "dv_kms": 4.159,
+    "arrival_vinf": 2.52
+   }
+  },
+  "golevka": {
+   "key": "golevka",
+   "query": "6489",
+   "name": "6489 Golevka",
+   "fullname": "6489 Golevka (1991 JX)",
+   "spkid": "20006489",
+   "des": "6489",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.6190939112625774,
+    "a": 2.474378474226095,
+    "q": 0.9425058266735333,
+    "i": 2.260612192245343,
+    "om": 208.5519487506632,
+    "w": 69.78033485126763,
+    "ma": 302.9054901495539,
+    "tp": 2461425.970365249,
+    "per": 1421.666140969651,
+    "n": 0.253224009227976,
+    "ad": 4.006251121778656,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "8968",
+   "phys": {
+    "H": "19.22",
+    "diameter": "0.53",
+    "rot_per": "6.026",
+    "albedo": "0.151"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20006489.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 1445,
+    "interpolation_km": 0.292,
+    "retrieved": "2026-12-22",
+    "sha256": "2631865863a50f9b4fd622ae2cf2c3ba758b34a6b3925b7a382b12a711c58326",
+    "solution": {
+     "orbit_id": "107",
+     "soln_date": "2022-12-20 14:07:28",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "107",
+    "soln_date": "2022-12-20 14:07:28",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     10347.0,
+     10467.0
+    ],
+    "tof": [
+     [
+      570.0,
+      1070.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Rendezvous",
+    "vinf_max": 7.0,
+    "x": [
+     10407.8632928,
+     0.0225396464432,
+     0.52377788459,
+     6.29879176421,
+     0.244452962015,
+     909.705685744
+    ]
+   },
+   "found": {
+    "launch": "2028-06-29",
+    "arrival": "2030-12-26",
+    "tof_days": 910,
+    "c3": 39.67,
+    "dv_kms": 2.769,
+    "arrival_vinf": 1.81
+   }
+  },
+  "mithra": {
+   "key": "mithra",
+   "query": "4486",
+   "name": "4486 Mithra",
+   "fullname": "4486 Mithra (1987 SB)",
+   "spkid": "20004486",
+   "des": "4486",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.6598497273787389,
+    "a": 2.205244726398452,
+    "q": 0.7501145948810319,
+    "i": 3.02960328482315,
+    "om": 82.16376536118175,
+    "w": 169.3002251058398,
+    "ma": 336.4031482376801,
+    "tp": 2461278.90345094,
+    "per": 1196.144410392143,
+    "n": 0.3009670043786586,
+    "ad": 3.660374857915873,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "14561",
+   "phys": {
+    "H": "15.62",
+    "diameter": "1.849",
+    "rot_per": "67.5",
+    "albedo": "0.297"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20004486.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 1850,
+    "interpolation_km": 0.039,
+    "retrieved": "2026-12-22",
+    "sha256": "5db94c591b5f1def5098eec0379a4385eae4228f68e1c1c34ae87a9f862d34a8",
+    "solution": {
+     "orbit_id": "423",
+     "soln_date": "2026-12-12 05:52:20",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "423",
+    "soln_date": "2026-12-12 05:52:20",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     13042.0,
+     13162.0
+    ],
+    "tof": [
+     [
+      180.0,
+      340.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 2.0,
+    "x": [
+     13100.1579256,
+     0.928227816361,
+     0.0126908215293,
+     1.35476713545,
+     0.0542580554185,
+     263.061534605
+    ]
+   },
+   "found": {
+    "launch": "2035-11-13",
+    "arrival": "2036-08-02",
+    "tof_days": 263,
+    "c3": 1.84,
+    "dv_kms": 0.0,
+    "arrival_vinf": 16.5
+   }
+  },
+  "castalia": {
+   "key": "castalia",
+   "query": "4769",
+   "name": "4769 Castalia",
+   "fullname": "4769 Castalia (1989 PB)",
+   "spkid": "20004769",
+   "des": "4769",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.4831758015789954,
+    "a": 1.06308849137437,
+    "q": 0.5494298574051537,
+    "i": 8.885190449241405,
+    "om": 325.4991410102804,
+    "w": 121.4523453593787,
+    "ma": 143.6125672636032,
+    "tp": 2461040.7861800822,
+    "per": 400.3617250634425,
+    "n": 0.8991868539455247,
+    "ad": 1.576747125343586,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "13488",
+   "phys": {
+    "H": "17.38",
+    "diameter": "1.4",
+    "rot_per": "4.095",
+    "albedo": "0.092"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20004769.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 3283,
+    "interpolation_km": 0.199,
+    "retrieved": "2026-12-22",
+    "sha256": "be1fe322ee33f03b073363585ef6fae803150811f49c87f423f3ec89422b28b0",
+    "solution": {
+     "orbit_id": "187",
+     "soln_date": "2026-07-07 06:18:55",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "187",
+    "soln_date": "2026-07-07 06:18:55",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     12757.0,
+     12877.0
+    ],
+    "tof": [
+     [
+      150.0,
+      270.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 1.5,
+    "x": [
+     12796.3823063,
+     0.595976344876,
+     0.658809388954,
+     0.529110961131,
+     0.0520025757608,
+     232.186028208
+    ]
+   },
+   "found": {
+    "launch": "2035-01-13",
+    "arrival": "2035-09-02",
+    "tof_days": 232,
+    "c3": 0.28,
+    "dv_kms": 0.0,
+    "arrival_vinf": 13.91
+   }
+  },
+  "halley": {
+   "key": "halley",
+   "query": "1P",
+   "name": "1P/Halley",
+   "fullname": "1P/Halley",
+   "spkid": "1000036",
+   "des": "1P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.9679359956953211,
+    "a": 17.92863504856923,
+    "q": 0.5748638313743413,
+    "i": 162.1905300439129,
+    "om": 59.09894720612437,
+    "w": 112.2414314637764,
+    "ma": 274.3823371366792,
+    "tp": 2446469.9736161465,
+    "per": 27728.04608790421,
+    "n": 0.01298324443268444,
+    "ad": 35.28240626576412,
+    "epoch": 2439875.5
+   },
+   "condition_code": "0",
+   "data_arc": "57852",
+   "phys": {
+    "diameter": "11.0",
+    "albedo": "0.04"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000036.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     1577880000.0,
+     2177496000.0
+    ],
+    "coverage_utc": [
+     "2050-01-01",
+     "2069-01-01"
+    ],
+    "samples": 651,
+    "interpolation_km": 0.039,
+    "retrieved": "2026-12-22",
+    "sha256": "6acb1923bba198958209cc7ab6ef6b43442682d17d248566728b210a4c974348",
+    "solution": {
+     "orbit_id": "75",
+     "soln_date": "2025-11-21 15:57:34",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "75",
+    "soln_date": "2025-11-21 15:57:34",
+    "epoch_jd": 2439875.5
+   },
+   "preset": {
+    "launch": [
+     21979.25,
+     22099.25
+    ],
+    "tof": [
+     [
+      250.0,
+      470.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 5.0,
+    "x": [
+     22008.4929184,
+     0.805146502115,
+     0.688653387383,
+     4.12310570607,
+     0.292354505765,
+     402.338725919
+    ]
+   },
+   "found": {
+    "launch": "2060-04-03",
+    "arrival": "2061-05-10",
+    "tof_days": 402,
+    "c3": 17.0,
+    "dv_kms": 0.0,
+    "arrival_vinf": 45.37
+   }
+  },
+  "tempel1": {
+   "key": "tempel1",
+   "query": "9P",
+   "name": "9P/Tempel 1",
+   "fullname": "9P/Tempel 1",
+   "spkid": "1000093",
+   "des": "9P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.5096892174438891,
+    "a": 3.14605285534925,
+    "q": 1.542543637469178,
+    "i": 10.47349060817013,
+    "om": 68.75268730432059,
+    "w": 179.1985391010766,
+    "ma": 338.3505327281741,
+    "tp": 2457603.0722511364,
+    "per": 2038.203058538307,
+    "n": 0.1766261700432209,
+    "ad": 4.749562073229322,
+    "epoch": 2457480.5
+   },
+   "condition_code": "0",
+   "data_arc": "6628",
+   "phys": {
+    "diameter": "6.0",
+    "rot_per": "40.7",
+    "albedo": "0.05"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000093.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.057,
+    "retrieved": "2026-12-22",
+    "sha256": "106c98f5a52d6d44925e1665aedfeaf2072cb46cf340cdc07d478a3f5df35184",
+    "solution": {
+     "orbit_id": "K284/4",
+     "soln_date": "2026-12-21 11:00:02",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K284/4",
+    "soln_date": "2026-12-21 11:00:02",
+    "epoch_jd": 2457480.5
+   },
+   "preset": {
+    "launch": [
+     11912.0,
+     12032.0
+    ],
+    "tof": [
+     [
+      340.0,
+      620.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 5.5,
+    "x": [
+     11972.6593838,
+     0.305228140548,
+     0.524699974075,
+     4.63282301422,
+     0.269101659612,
+     479.62849148
+    ]
+   },
+   "found": {
+    "launch": "2032-10-11",
+    "arrival": "2034-02-03",
+    "tof_days": 480,
+    "c3": 21.46,
+    "dv_kms": 0.0,
+    "arrival_vinf": 10.02
+   }
+  },
+  "wild2": {
+   "key": "wild2",
+   "query": "81P",
+   "name": "81P/Wild 2",
+   "fullname": "81P/Wild 2",
+   "spkid": "1000107",
+   "des": "81P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.5373989074039759,
+    "a": 3.449745576954065,
+    "q": 1.595856073077252,
+    "i": 3.237004165431018,
+    "om": 136.1102210060911,
+    "w": 41.72523072262423,
+    "ma": 187.5966813872257,
+    "tp": 2459929.284580004,
+    "per": 2340.34038351438,
+    "n": 0.1538237781717054,
+    "ad": 5.303635080830879,
+    "epoch": 2458808.5
+   },
+   "condition_code": "0",
+   "data_arc": "3613",
+   "phys": {
+    "diameter": "4.0"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000107.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 882,
+    "interpolation_km": 0.252,
+    "retrieved": "2026-12-22",
+    "sha256": "b0953cc21e9720e96ce8b466ea824108170b8cee3fb29a022f9d08aaece70889",
+    "solution": {
+     "orbit_id": "K222/38",
+     "soln_date": "2026-12-02 09:51:18",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K222/38",
+    "soln_date": "2026-12-02 09:51:18",
+    "epoch_jd": 2458808.5
+   },
+   "preset": {
+    "launch": [
+     12552.0,
+     12672.0
+    ],
+    "tof": [
+     [
+      280.0,
+      520.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 5.0,
+    "x": [
+     12613.7142492,
+     0.0609119129187,
+     0.567709063695,
+     4.047289466,
+     0.250528847266,
+     391.103988534
+    ]
+   },
+   "found": {
+    "launch": "2034-07-14",
+    "arrival": "2035-08-09",
+    "tof_days": 391,
+    "c3": 16.38,
+    "dv_kms": 0.0,
+    "arrival_vinf": 7.79
+   }
+  },
+  "hartley2": {
+   "key": "hartley2",
+   "query": "103P",
+   "name": "103P/Hartley 2",
+   "fullname": "103P/Hartley 2",
+   "spkid": "1000041",
+   "des": "103P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.6935978582738623,
+    "a": 3.475652486012047,
+    "q": 1.064947365609866,
+    "i": 13.59946822766365,
+    "om": 219.742174033182,
+    "w": 181.3218452740314,
+    "ma": 251.7821725839079,
+    "tp": 2457863.957983733,
+    "per": 2366.753059633134,
+    "n": 0.1521071235272018,
+    "ad": 5.886357606414228,
+    "epoch": 2457152.5
+   },
+   "condition_code": "0",
+   "data_arc": "6202",
+   "phys": {
+    "diameter": "1.6",
+    "rot_per": "18.1"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000041.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 995,
+    "interpolation_km": 0.265,
+    "retrieved": "2026-12-22",
+    "sha256": "297879e8350de5d993edbbb76ab5a6ebf0caa201c7507fb6e2c011fde5fcbdb8",
+    "solution": {
+     "orbit_id": "K233/6",
+     "soln_date": "2026-12-15 18:10:10",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K233/6",
+    "soln_date": "2026-12-15 18:10:10",
+    "epoch_jd": 2457152.5
+   },
+   "preset": {
+    "launch": [
+     14937.0,
+     15057.0
+    ],
+    "tof": [
+     [
+      550.0,
+      1010.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 2.5,
+    "x": [
+     14982.6130746,
+     0.554736170404,
+     0.507428564771,
+     1.45614341534,
+     0.63736760239,
+     792.335389137
+    ]
+   },
+   "found": {
+    "launch": "2041-01-07",
+    "arrival": "2043-03-10",
+    "tof_days": 792,
+    "c3": 2.12,
+    "dv_kms": 0.0,
+    "arrival_vinf": 11.69
+   }
+  },
+  "borrelly": {
+   "key": "borrelly",
+   "query": "19P",
+   "name": "19P/Borrelly",
+   "fullname": "19P/Borrelly",
+   "spkid": "1000005",
+   "des": "19P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.637905167468658,
+    "a": 3.606961348253051,
+    "q": 1.306062065342712,
+    "i": 29.31742259578772,
+    "om": 74.2981032540767,
+    "w": 351.8632567518044,
+    "ma": 313.1295527995831,
+    "tp": 2459612.267125755,
+    "per": 2502.134549097954,
+    "n": 0.1438771548595513,
+    "ad": 5.907860631163389,
+    "epoch": 2459286.5
+   },
+   "condition_code": "0",
+   "data_arc": "4001",
+   "phys": {
+    "diameter": "4.8",
+    "albedo": "0.022"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000005.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 962,
+    "interpolation_km": 0.039,
+    "retrieved": "2026-12-22",
+    "sha256": "3f6345df5ecf8e1887988ff4820c119d1f85900fa2f67bf7fe937853282ca51f",
+    "solution": {
+     "orbit_id": "K283/1",
+     "soln_date": "2026-09-04 10:21:01",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K283/1",
+    "soln_date": "2026-09-04 10:21:01",
+    "epoch_jd": 2459286.5
+   },
+   "preset": {
+    "launch": [
+     10382.0,
+     10502.0
+    ],
+    "tof": [
+     [
+      100.0,
+      180.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 4.0,
+    "x": [
+     10448.2337222,
+     0.148970172954,
+     0.47099848651,
+     3.0937806802,
+     0.0742888650272,
+     134.832848015
+    ]
+   },
+   "found": {
+    "launch": "2028-08-09",
+    "arrival": "2028-12-22",
+    "tof_days": 135,
+    "c3": 9.57,
+    "dv_kms": 0.0,
+    "arrival_vinf": 17.05
+   }
+  },
+  "wirtanen": {
+   "key": "wirtanen",
+   "query": "46P",
+   "name": "46P/Wirtanen",
+   "fullname": "46P/Wirtanen",
+   "spkid": "1000109",
+   "des": "46P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.6587550054889648,
+    "a": 3.092661874753647,
+    "q": 1.055355384474796,
+    "i": 11.7475487582537,
+    "om": 82.15763392494087,
+    "w": 356.341071857073,
+    "ma": 0.01247351001231614,
+    "tp": 2458465.4311691285,
+    "per": 1986.538963818003,
+    "n": 0.1812197024860276,
+    "ad": 5.129968365032498,
+    "epoch": 2458465.5
+   },
+   "condition_code": "2",
+   "data_arc": "3693",
+   "phys": {
+    "diameter": "1.2"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000109.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 1066,
+    "interpolation_km": 0.077,
+    "retrieved": "2026-12-22",
+    "sha256": "2dae78ff391f04288eb4936e784c1689967ad34075ac817b512c8265d44a0454",
+    "solution": {
+     "orbit_id": "K243/4",
+     "soln_date": "2024-02-21 09:51:41",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K243/4",
+    "soln_date": "2024-02-21 09:51:41",
+    "epoch_jd": 2458465.5
+   },
+   "preset": {
+    "launch": [
+     12072.0,
+     12192.0
+    ],
+    "tof": [
+     [
+      530.0,
+      990.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 2.5,
+    "x": [
+     12119.7104576,
+     0.721150351441,
+     0.482944599554,
+     1.45674905921,
+     0.538606829945,
+     771.084482133
+    ]
+   },
+   "found": {
+    "launch": "2033-03-07",
+    "arrival": "2035-04-17",
+    "tof_days": 771,
+    "c3": 2.12,
+    "dv_kms": 0.0,
+    "arrival_vinf": 11.01
+   }
+  },
+  "giacobini_zinner": {
+   "key": "giacobini_zinner",
+   "query": "21P",
+   "name": "21P/Giacobini\u2013Zinner",
+   "fullname": "21P/Giacobini-Zinner",
+   "spkid": "1000032",
+   "des": "21P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.7104704806622195,
+    "a": 3.500302848566958,
+    "q": 1.013441001282255,
+    "i": 32.00259232473697,
+    "om": 195.4044801966894,
+    "w": 172.8124824274951,
+    "ma": 314.6585273385604,
+    "tp": 2458371.7659019353,
+    "per": 2391.976226852044,
+    "n": 0.1505031680326428,
+    "ad": 5.98716469585166,
+    "epoch": 2458070.5
+   },
+   "condition_code": "0",
+   "data_arc": "4922",
+   "phys": {
+    "diameter": "2.0"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000032.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 986,
+    "interpolation_km": 0.08,
+    "retrieved": "2026-12-22",
+    "sha256": "07ac0477088edc65d4a9a92a1c50546d6d4e2e6e5a4df95c63eea531d124d2a4",
+    "solution": {
+     "orbit_id": "K253/4",
+     "soln_date": "2025-11-23 22:20:59",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K253/4",
+    "soln_date": "2025-11-23 22:20:59",
+    "epoch_jd": 2458070.5
+   },
+   "preset": {
+    "launch": [
+     15647.0,
+     15767.0
+    ],
+    "tof": [
+     [
+      550.0,
+      1010.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 2.5,
+    "x": [
+     15712.1052161,
+     0.538267845369,
+     0.496073726973,
+     1.52911728038,
+     0.609553289504,
+     773.184882506
+    ]
+   },
+   "found": {
+    "launch": "2043-01-07",
+    "arrival": "2045-02-18",
+    "tof_days": 773,
+    "c3": 2.34,
+    "dv_kms": 0.0,
+    "arrival_vinf": 20.42
+   }
+  },
+  "halebopp": {
+   "key": "halebopp",
+   "query": "C/1995 O1",
+   "name": "C/1995 O1",
+   "fullname": "C/1995 O1 (Hale-Bopp)",
+   "spkid": "1000132",
+   "des": "1995 O1",
+   "kind": "comet",
+   "elements": {
+    "e": 0.9949810027633206,
+    "a": 177.4333839117583,
+    "q": 0.890537663547794,
+    "i": 89.28759424740302,
+    "om": 282.7334213961641,
+    "w": 130.4146670659176,
+    "ma": 3.878386339423241,
+    "tp": 2450537.134907144,
+    "per": 863279.5034870314,
+    "n": 0.0004170144183266921,
+    "ad": 353.9762301599687,
+    "epoch": 2459837.5
+   },
+   "condition_code": "None",
+   "data_arc": "10665",
+   "phys": {
+    "diameter": "60",
+    "albedo": "0.04"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000132.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     -176299200.0,
+     315576000.0
+    ],
+    "coverage_utc": [
+     "1994-06-01",
+     "2010-01-01"
+    ],
+    "samples": 413,
+    "interpolation_km": 0.124,
+    "retrieved": "2026-12-22",
+    "sha256": "5ec0c6dcc49da9890e370042971eaf8435a6b8939698f291be4e1f65ad8da48b",
+    "solution": {
+     "orbit_id": "226",
+     "soln_date": "2022-08-01 01:56:46",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "226",
+    "soln_date": "2022-08-01 01:56:46",
+    "epoch_jd": 2459837.5
+   },
+   "preset": {
+    "launch": [
+     -1777.350000000033,
+     -1657.350000000033
+    ],
+    "tof": [
+     [
+      520.0,
+      980.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 2.5,
+    "x": [
+     -1721.86227016,
+     0.816817414105,
+     0.517176360142,
+     1.49980856667,
+     0.52239031483,
+     752.331425391
+    ],
+    "note": "Comet Hale\u2013Bopp has left the inner Solar System. The window shown is the one before its perihelion in April 1997."
+   },
+   "found": {
+    "launch": "1995-04-15",
+    "arrival": "1997-05-06",
+    "tof_days": 752,
+    "c3": 2.25,
+    "dv_kms": 0.0,
+    "arrival_vinf": 49.81
+   }
+  },
+  "neowise": {
+   "key": "neowise",
+   "query": "C/2020 F3",
+   "name": "C/2020 F3",
+   "fullname": "C/2020 F3 (NEOWISE)",
+   "spkid": "1003667",
+   "des": "2020 F3",
+   "kind": "comet",
+   "elements": {
+    "e": 0.9991780262531292,
+    "a": 358.4679565529321,
+    "q": 0.2946512493809196,
+    "i": 128.9375027594809,
+    "om": 61.01042818536988,
+    "w": 37.2786584481257,
+    "ma": 0.0003370720801246702,
+    "tp": 2459034.1788980444,
+    "per": 2478985.217997125,
+    "n": 0.0001452207126474352,
+    "ad": 716.6412618564832,
+    "epoch": 2459036.5
+   },
+   "condition_code": "None",
+   "data_arc": "438",
+   "phys": {},
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1003667.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     581083200.0,
+     1009800000.0
+    ],
+    "coverage_utc": [
+     "2018-06-01",
+     "2032-01-01"
+    ],
+    "samples": 560,
+    "interpolation_km": 0.047,
+    "retrieved": "2026-12-22",
+    "sha256": "fb96808c2f0fad275c35cd2752e7f974693faad913fe880f433d10d69c8a4b94",
+    "solution": {
+     "orbit_id": "31",
+     "soln_date": "2024-07-30 14:57:24",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "31",
+    "soln_date": "2024-07-30 14:57:24",
+    "epoch_jd": 2459036.5
+   },
+   "preset": {
+    "launch": [
+     7232.125,
+     7352.125
+    ],
+    "tof": [
+     [
+      240.0,
+      440.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 7.5,
+    "x": [
+     7293.53668506,
+     0.475451118322,
+     0.355260965079,
+     6.59017936807,
+     0.0636120123418,
+     331.837627352
+    ],
+    "note": "Comet NEOWISE has left the inner Solar System. The window shown is the one before its perihelion in July 2020."
+   },
+   "found": {
+    "launch": "2019-12-20",
+    "arrival": "2020-11-16",
+    "tof_days": 332,
+    "c3": 43.43,
+    "dv_kms": 0.0,
+    "arrival_vinf": 28.1
+   }
+  },
+  "eurybates": {
+   "key": "eurybates",
+   "query": "3548",
+   "name": "3548 Eurybates & Queta",
+   "fullname": "3548 Eurybates (1973 SO)",
+   "spkid": "20003548",
+   "des": "3548",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.09059867172297777,
+    "a": 5.217371617810976,
+    "q": 4.744684679352138,
+    "i": 8.05147293527498,
+    "om": 43.5587275998936,
+    "w": 28.69968222483612,
+    "ma": 125.7480299363769,
+    "tp": 2459680.040792625,
+    "per": 4352.873877483393,
+    "n": 0.08270398135406888,
+    "ad": 5.690058556269814,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "18532",
+   "phys": {
+    "H": "9.79",
+    "diameter": "63.885",
+    "rot_per": "8.711",
+    "albedo": "0.052"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20003548.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "aae01b7c72781c575d010cdfcf3bf55b69245477847f2f0e5dcfc17c65b2ddc5",
+    "solution": {
+     "orbit_id": "61",
+     "soln_date": "2024-09-11 13:13:27",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "61",
+    "soln_date": "2024-09-11 13:13:27",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11402.0,
+     11522.0
+    ],
+    "tof": [
+     [
+      520.0,
+      960.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 9.5,
+    "x": [
+     11460.0441292,
+     0.904046858137,
+     0.475791904867,
+     8.33476360394,
+     0.00100000000004,
+     748.457857735
+    ]
+   },
+   "found": {
+    "launch": "2031-05-18",
+    "arrival": "2033-06-04",
+    "tof_days": 748,
+    "c3": 69.47,
+    "dv_kms": 0.379,
+    "arrival_vinf": 7.06
+   }
+  },
+  "polymele": {
+   "key": "polymele",
+   "query": "15094",
+   "name": "15094 Polymele",
+   "fullname": "15094 Polymele (1999 WB2)",
+   "spkid": "20015094",
+   "des": "15094",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.09592245810512318,
+    "a": 5.191514133435046,
+    "q": 4.693531336468467,
+    "i": 12.97735158439746,
+    "om": 50.33105662992578,
+    "w": 5.86529887136951,
+    "ma": 143.4220008064438,
+    "tp": 2459479.2150800433,
+    "per": 4320.554501402195,
+    "n": 0.08332263830560761,
+    "ad": 5.689496930401624,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "12047",
+   "phys": {
+    "H": "11.77",
+    "diameter": "21.075",
+    "rot_per": "5.8607",
+    "albedo": "0.091"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20015094.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "e9789f36052f912c04e0011df20105daf92fbdee1ac2aed74a8e84764691d432",
+    "solution": {
+     "orbit_id": "21",
+     "soln_date": "2024-09-12 15:34:35",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "21",
+    "soln_date": "2024-09-12 15:34:35",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11407.0,
+     11527.0
+    ],
+    "tof": [
+     [
+      520.0,
+      960.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 9.5,
+    "x": [
+     11465.3558114,
+     0.921294420549,
+     0.488430474856,
+     8.33285777314,
+     0.00130306394192,
+     735.362386061
+    ]
+   },
+   "found": {
+    "launch": "2031-05-23",
+    "arrival": "2033-05-27",
+    "tof_days": 735,
+    "c3": 69.44,
+    "dv_kms": 0.31,
+    "arrival_vinf": 7.19
+   }
+  },
+  "leucus": {
+   "key": "leucus",
+   "query": "11351",
+   "name": "11351 Leucus",
+   "fullname": "11351 Leucus (1997 TS25)",
+   "spkid": "20011351",
+   "des": "11351",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.06495789797701287,
+    "a": 5.312382832170665,
+    "q": 4.967301610143688,
+    "i": 11.54341670108032,
+    "om": 251.0799335752079,
+    "w": 162.4048390063255,
+    "ma": 139.1721755085774,
+    "tp": 2459471.550179051,
+    "per": 4472.31591564372,
+    "n": 0.08049520802874313,
+    "ad": 5.657464054197642,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "10340",
+   "phys": {
+    "H": "10.87",
+    "diameter": "34.155",
+    "rot_per": "445.924",
+    "albedo": "0.079"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20011351.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "f9e6dfb272ecc698247426d95f9dbc9789722abeaec8395529e38b4372bbfe27",
+    "solution": {
+     "orbit_id": "28",
+     "soln_date": "2025-04-11 14:15:14",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "28",
+    "soln_date": "2025-04-11 14:15:14",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     16172.0,
+     16292.0
+    ],
+    "tof": [
+     [
+      590.0,
+      1090.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 9.5,
+    "x": [
+     16229.851236,
+     0.964952117013,
+     0.502445158758,
+     8.33246562616,
+     0.00151667354899,
+     852.657202949
+    ]
+   },
+   "found": {
+    "launch": "2044-06-07",
+    "arrival": "2046-10-08",
+    "tof_days": 853,
+    "c3": 69.43,
+    "dv_kms": 0.477,
+    "arrival_vinf": 6.46
+   }
+  },
+  "orus": {
+   "key": "orus",
+   "query": "21900",
+   "name": "21900 Orus",
+   "fullname": "21900 Orus (1999 VQ10)",
+   "spkid": "20021900",
+   "des": "21900",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.03672540559818106,
+    "a": 5.123374239403683,
+    "q": 4.93521624243031,
+    "i": 8.468580378470353,
+    "om": 258.5504431073313,
+    "w": 182.7884930129634,
+    "ma": 96.92267457127365,
+    "tp": 2460060.1046534386,
+    "per": 4235.77172811405,
+    "n": 0.08499041570407942,
+    "ad": 5.311532236377056,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "9612",
+   "phys": {
+    "H": "10.04",
+    "diameter": "50.810",
+    "rot_per": "13.45",
+    "albedo": "0.075"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20021900.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "d62a721b7ceac464064ae6198cb18a321d67cf3e03b42d33dc1f6c44b7a898bb",
+    "solution": {
+     "orbit_id": "40",
+     "soln_date": "2025-04-11 14:04:36",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "40",
+    "soln_date": "2025-04-11 14:04:36",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11792.0,
+     11912.0
+    ],
+    "tof": [
+     [
+      600.0,
+      1120.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 9.5,
+    "x": [
+     11852.8806636,
+     0.982073987741,
+     0.502019767366,
+     8.33071402351,
+     0.00261299620434,
+     863.49851227
+    ]
+   },
+   "found": {
+    "launch": "2032-06-13",
+    "arrival": "2034-10-25",
+    "tof_days": 863,
+    "c3": 69.4,
+    "dv_kms": 0.422,
+    "arrival_vinf": 6.12
+   }
+  },
+  "patroclus": {
+   "key": "patroclus",
+   "query": "617",
+   "name": "617 Patroclus\u2013Menoetius",
+   "fullname": "617 Patroclus (A906 UL)",
+   "spkid": "20000617",
+   "des": "617",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1391467916238868,
+    "a": 5.205975173988769,
+    "q": 4.481580431254625,
+    "i": 22.06359071054631,
+    "om": 44.34968792774898,
+    "w": 308.8377281363527,
+    "ma": 58.67543160284279,
+    "tp": 2460493.3600751157,
+    "per": 4338.619521053271,
+    "n": 0.08297570189160172,
+    "ad": 5.930369916722912,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "43606",
+   "phys": {
+    "H": "8.22",
+    "diameter": "140.362",
+    "rot_per": "102.8",
+    "albedo": "0.047"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000617.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "e087f6348109a73566d9af3ae4a1999c6e4f280fb08de6e0780ee3e6f7b7d44f",
+    "solution": {
+     "orbit_id": "87",
+     "soln_date": "2026-09-09 15:56:19",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "87",
+    "soln_date": "2026-09-09 15:56:19",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     12852.0,
+     12972.0
+    ],
+    "tof": [
+     [
+      590.0,
+      1090.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 9.5,
+    "x": [
+     12912.1542045,
+     0.883035832644,
+     0.500821406665,
+     8.33281241604,
+     0.00118765202284,
+     842.478403917
+    ]
+   },
+   "found": {
+    "launch": "2035-05-09",
+    "arrival": "2037-08-28",
+    "tof_days": 842,
+    "c3": 69.44,
+    "dv_kms": 0.18,
+    "arrival_vinf": 7.48
+   }
+  },
+  "hektor": {
+   "key": "hektor",
+   "query": "624",
+   "name": "624 Hektor",
+   "fullname": "624 Hektor (A907 CF)",
+   "spkid": "20000624",
+   "des": "624",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.02434489234275647,
+    "a": 5.276986092673823,
+    "q": 5.148518434353456,
+    "i": 18.14715224028094,
+    "om": 342.8018513679027,
+    "w": 181.288859678094,
+    "ma": 24.91385327109803,
+    "tp": 2460894.0809562816,
+    "per": 4427.691475031043,
+    "n": 0.08130647811170628,
+    "ad": 5.405453750994191,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "43526",
+   "phys": {
+    "H": "7.32",
+    "diameter": "225",
+    "rot_per": "6.924",
+    "albedo": "0.025"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000624.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "ddbf7c4f6a8130b84734b3ae1794d2aa00a3bf26327ddec8b90da210d2168960",
+    "solution": {
+     "orbit_id": "139",
+     "soln_date": "2026-06-05 03:50:35",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "139",
+    "soln_date": "2026-06-05 03:50:35",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     14987.0,
+     15107.0
+    ],
+    "tof": [
+     [
+      660.0,
+      1220.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 9.5,
+    "x": [
+     15043.6192267,
+     0.720308490984,
+     0.49834765684,
+     8.33003822832,
+     0.00256730933514,
+     945.098837855
+    ]
+   },
+   "found": {
+    "launch": "2041-03-09",
+    "arrival": "2043-10-10",
+    "tof_days": 945,
+    "c3": 69.39,
+    "dv_kms": 0.557,
+    "arrival_vinf": 6.43
+   }
+  },
+  "achilles": {
+   "key": "achilles",
+   "query": "588",
+   "name": "588 Achilles",
+   "fullname": "588 Achilles (A906 DN)",
+   "spkid": "20000588",
+   "des": "588",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.148117524873686,
+    "a": 5.215906988352895,
+    "q": 4.443339755266702,
+    "i": 10.31507282705955,
+    "om": 316.5298906019931,
+    "w": 134.3146427558605,
+    "ma": 93.31385566999712,
+    "tp": 2460072.687722241,
+    "per": 4351.041086857272,
+    "n": 0.08273881878234011,
+    "ad": 5.988474221439088,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "43881",
+   "phys": {
+    "H": "8.20",
+    "diameter": "130.099",
+    "rot_per": "7.306",
+    "albedo": "0.043"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20000588.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "d4d50c63e8cf8bc2497023a2d02f1d8fbe9f237ada916793f87d91ce75409722",
+    "solution": {
+     "orbit_id": "117",
+     "soln_date": "2026-06-05 03:47:59",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "117",
+    "soln_date": "2026-06-05 03:47:59",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     12202.0,
+     12322.0
+    ],
+    "tof": [
+     [
+      710.0,
+      1330.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 9.5,
+    "x": [
+     12264.0719924,
+     0.104147741426,
+     0.509707977142,
+     8.33177188604,
+     0.00175166838569,
+     1029.063649
+    ]
+   },
+   "found": {
+    "launch": "2033-07-30",
+    "arrival": "2036-05-24",
+    "tof_days": 1029,
+    "c3": 69.42,
+    "dv_kms": 0.245,
+    "arrival_vinf": 7.45
+   }
+  },
+  "2010_tk7": {
+   "key": "2010_tk7",
+   "query": "2010 TK7",
+   "name": "2010 TK7",
+   "fullname": "706765 Ushas (2010 TK7)",
+   "spkid": "20706765",
+   "des": "706765",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1902680595539314,
+    "a": 0.998507915405561,
+    "q": 0.8085237518921038,
+    "i": 20.90571103737795,
+    "om": 96.41454259883588,
+    "w": 46.06984972911918,
+    "ma": 144.4203265437717,
+    "tp": 2461054.298604942,
+    "per": 364.4397120581406,
+    "n": 0.9878177050654887,
+    "ad": 1.188492078919018,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "4115",
+   "phys": {
+    "H": "20.78",
+    "diameter": "0.379",
+    "albedo": "0.059"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20706765.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 1603,
+    "interpolation_km": 0.177,
+    "retrieved": "2026-12-22",
+    "sha256": "5abd6abc0b43af9c0ef55e9deecabd3dddf02ea7e37968c145244648fd865b26",
+    "solution": {
+     "orbit_id": "25",
+     "soln_date": "2024-07-31 04:15:54",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "25",
+    "soln_date": "2024-07-31 04:15:54",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     12152.0,
+     12272.0
+    ],
+    "tof": [
+     [
+      130.0,
+      230.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 2.0,
+    "x": [
+     12213.4910755,
+     0.454853547764,
+     0.480877992553,
+     1.13178818271,
+     0.337617622995,
+     178.353629171
+    ]
+   },
+   "found": {
+    "launch": "2033-06-09",
+    "arrival": "2033-12-04",
+    "tof_days": 178,
+    "c3": 1.28,
+    "dv_kms": 0.0,
+    "arrival_vinf": 13.36
+   }
+  },
+  "2020_xl5": {
+   "key": "2020_xl5",
+   "query": "2020 XL5",
+   "name": "2020 XL5",
+   "fullname": "614689 (2020 XL5)",
+   "spkid": "20614689",
+   "des": "614689",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.3871883798100225,
+    "a": 1.000690221197436,
+    "q": 0.6132345957602676,
+    "i": 13.84760090639309,
+    "om": 153.5685612557013,
+    "w": 88.04223124613588,
+    "ma": 91.69908769862731,
+    "tp": 2461107.3655348527,
+    "per": 365.6351256542054,
+    "n": 0.9845881173365856,
+    "ad": 1.388145846634604,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "4390",
+   "phys": {
+    "H": "20.28"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20614689.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 3203,
+    "interpolation_km": 0.092,
+    "retrieved": "2026-12-22",
+    "sha256": "810f11aeafbd2bbb7bd83641499a0bea1cb5a25582e012ae4e0f4e36a30a7519",
+    "solution": {
+     "orbit_id": "9",
+     "soln_date": "2024-12-31 05:29:30",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "9",
+    "soln_date": "2024-12-31 05:29:30",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     15857.0,
+     15977.0
+    ],
+    "tof": [
+     [
+      130.0,
+      230.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 2.0,
+    "x": [
+     15911.1062948,
+     0.598849668874,
+     0.396225523669,
+     1.26240028726,
+     0.0977154171211,
+     185.280991957
+    ]
+   },
+   "found": {
+    "launch": "2043-07-25",
+    "arrival": "2044-01-26",
+    "tof_days": 185,
+    "c3": 1.59,
+    "dv_kms": 0.0,
+    "arrival_vinf": 16.38
+   }
+  },
+  "cruithne": {
+   "key": "cruithne",
+   "query": "3753",
+   "name": "3753 Cruithne",
+   "fullname": "3753 Cruithne (1986 TO)",
+   "spkid": "20003753",
+   "des": "3753",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.5149036012470138,
+    "a": 0.9977971735230374,
+    "q": 0.4840278155619339,
+    "i": 19.80238133556275,
+    "om": 126.1886918392074,
+    "w": 43.88301576978012,
+    "ma": 182.1324439296505,
+    "tp": 2461380.3688955596,
+    "per": 364.0506668674706,
+    "n": 0.9888733430917043,
+    "ad": 1.511566531484141,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "19362",
+   "phys": {
+    "H": "15.42",
+    "diameter": "2.071",
+    "rot_per": "27.3099",
+    "albedo": "0.365"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20003753.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 6408,
+    "interpolation_km": 0.0,
+    "retrieved": "2026-12-22",
+    "sha256": "bb66cb61e7701ebae29f805523a6ab92c6262f2057032d55a08b461b8eaa8c8c",
+    "solution": {
+     "orbit_id": "315",
+     "soln_date": "2026-10-22 06:49:17",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "315",
+    "soln_date": "2026-10-22 06:49:17",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     16322.0,
+     16442.0
+    ],
+    "tof": [
+     [
+      570.0,
+      1070.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 3.0,
+    "x": [
+     16368.7368217,
+     0.341306023808,
+     0.550001338775,
+     2.05106342705,
+     0.573788501519,
+     830.087839859
+    ]
+   },
+   "found": {
+    "launch": "2044-10-24",
+    "arrival": "2047-02-01",
+    "tof_days": 830,
+    "c3": 4.21,
+    "dv_kms": 0.0,
+    "arrival_vinf": 19.63
+   }
+  },
+  "eureka": {
+   "key": "eureka",
+   "query": "5261",
+   "name": "5261 Eureka",
+   "fullname": "5261 Eureka (1990 MB)",
+   "spkid": "20005261",
+   "des": "5261",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.06484967251555135,
+    "a": 1.523573009393762,
+    "q": 1.424769798681044,
+    "i": 20.28109407445179,
+    "om": 245.0120820776626,
+    "w": 95.48195833121332,
+    "ma": 336.9110459979056,
+    "tp": 2461244.554988298,
+    "per": 686.8997090907937,
+    "n": 0.5240939765086078,
+    "ad": 1.622376220106481,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "16509",
+   "phys": {
+    "H": "16.10",
+    "diameter": "1.878",
+    "rot_per": "2.6902",
+    "albedo": "0.182"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20005261.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     1956484800.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2062-01-01"
+    ],
+    "samples": 802,
+    "interpolation_km": 0.048,
+    "retrieved": "2026-12-22",
+    "sha256": "8d23bb534070ca2d1704d43c399a13c9f878d1530129ffdecb1b39eaeeb940e1",
+    "solution": {
+     "orbit_id": "41",
+     "soln_date": "2025-11-06 09:26:22",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "41",
+    "soln_date": "2025-11-06 09:26:22",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11942.0,
+     12062.0
+    ],
+    "tof": [
+     [
+      200.0,
+      360.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 4.0,
+    "x": [
+     12014.1229593,
+     0.411937053145,
+     0.50135570744,
+     2.883194066,
+     0.272502765412,
+     265.395577714
+    ]
+   },
+   "found": {
+    "launch": "2032-11-22",
+    "arrival": "2033-08-14",
+    "tof_days": 265,
+    "c3": 8.31,
+    "dv_kms": 0.0,
+    "arrival_vinf": 8.5
+   }
+  },
+  "2001_qr322": {
+   "key": "2001_qr322",
+   "query": "2001 QR322",
+   "name": "2001 QR322",
+   "fullname": "612243 (2001 QR322)",
+   "spkid": "20612243",
+   "des": "612243",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.0262186163207767,
+    "a": 30.35584598909031,
+    "q": 29.55995771000976,
+    "i": 1.323274168033858,
+    "om": 151.6046777173173,
+    "w": 166.6732179854637,
+    "ma": 90.36094285117987,
+    "tp": 2445867.039065544,
+    "per": 61088.84836998077,
+    "n": 0.005893055927649555,
+    "ad": 31.15173426817086,
+    "epoch": 2461200.5
+   },
+   "condition_code": "3",
+   "data_arc": "8116",
+   "phys": {
+    "H": "8.10"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20612243.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "6adb3914d54cc1eab4d2e212859ac501b633218ba84d44a763658e87bbdec311",
+    "solution": {
+     "orbit_id": "18",
+     "soln_date": "2023-12-05 19:57:49",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "18",
+    "soln_date": "2023-12-05 19:57:49",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     15277.718280087724,
+     15457.718280087724
+    ],
+    "tof": [
+     [
+      800.0,
+      1190.0
+     ],
+     [
+      6290.0,
+      9430.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     15367.7182801,
+     0.606208305606,
+     0.494628282141,
+     8.57568871925,
+     0.217174324242,
+     994.00776792,
+     -0.276932786924,
+     5.01792869462,
+     0.214081782825,
+     7857.2
+    ]
+   },
+   "found": {
+    "launch": "2042-01-27",
+    "arrival": "2066-04-22",
+    "tof_days": 8851,
+    "c3": 73.54,
+    "dv_kms": 0.343,
+    "arrival_vinf": 4.88
+   }
+  },
+  "chariklo": {
+   "key": "chariklo",
+   "query": "10199",
+   "name": "10199 Chariklo",
+   "fullname": "10199 Chariklo (1997 CU26)",
+   "spkid": "20010199",
+   "des": "10199",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1708195854003942,
+    "a": 15.73437332078415,
+    "q": 13.04663419359278,
+    "i": 23.43190431353433,
+    "om": 300.4768909592962,
+    "w": 241.2066068296425,
+    "ma": 130.0890828375457,
+    "tp": 2452962.7055114415,
+    "per": 22796.73244821369,
+    "n": 0.01579173685605144,
+    "ad": 18.42211244797553,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "13501",
+   "phys": {
+    "H": "6.55",
+    "diameter": "302",
+    "rot_per": "7.004",
+    "albedo": "0.045"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20010199.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "efe76bcd28bfc71069f3c26b1dd570aa9d5c00920c04d4e1a10a2cb698f4f73e",
+    "solution": {
+     "orbit_id": "61",
+     "soln_date": "2025-11-06 06:24:01",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "61",
+    "soln_date": "2025-11-06 06:24:01",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     15274.233351576775,
+     15454.233351576775
+    ],
+    "tof": [
+     [
+      760.0,
+      1130.0
+     ],
+     [
+      3240.0,
+      4860.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     15364.2333516,
+     0.594257782761,
+     0.504182652159,
+     8.07645222542,
+     0.0543491584101,
+     944.519974156,
+     -0.334504582225,
+     12.0223888288,
+     0.103428126068,
+     4051.48793349
+    ]
+   },
+   "found": {
+    "launch": "2042-01-24",
+    "arrival": "2055-09-29",
+    "tof_days": 4996,
+    "c3": 65.23,
+    "dv_kms": 0.707,
+    "arrival_vinf": 4.58
+   }
+  },
+  "chiron": {
+   "key": "chiron",
+   "query": "2060",
+   "name": "2060 Chiron / 95P",
+   "fullname": "2060 Chiron (1977 UB)",
+   "spkid": "20002060",
+   "des": "2060",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.3797656311453571,
+    "a": 13.68426760850124,
+    "q": 8.4874530833968,
+    "i": 6.930574468846328,
+    "om": 209.2961258613147,
+    "w": 339.2878326589729,
+    "ma": 216.7198966018106,
+    "tp": 2468559.4211628377,
+    "per": 18489.73832227898,
+    "n": 0.0194702593257484,
+    "ad": 18.88108213360567,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "47770",
+   "phys": {
+    "H": "5.54",
+    "diameter": "166",
+    "rot_per": "5.918",
+    "albedo": "0.15"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20002060.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "6590b8f09cecbd7369aa85fe1c620201587bd3434cc3804dd8f8867c9e7ef48b",
+    "solution": {
+     "orbit_id": "171",
+     "soln_date": "2026-06-05 06:09:00",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "171",
+    "soln_date": "2026-06-05 06:09:00",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     10886.48766173473,
+     11066.48766173473
+    ],
+    "tof": [
+     [
+      710.0,
+      1070.0
+     ],
+     [
+      3060.0,
+      4600.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     10976.4876617,
+     0.572264003227,
+     0.523460189634,
+     7.7292838219,
+     0.0323739326007,
+     890.211830662,
+     6.18643894406,
+     18.086910342,
+     0.190132731182,
+     3829.95198313
+    ]
+   },
+   "found": {
+    "launch": "2030-01-19",
+    "arrival": "2042-12-22",
+    "tof_days": 4720,
+    "c3": 59.74,
+    "dv_kms": 1.052,
+    "arrival_vinf": 5.29
+   }
+  },
+  "pholus": {
+   "key": "pholus",
+   "query": "5145",
+   "name": "5145 Pholus",
+   "fullname": "5145 Pholus (1992 AD)",
+   "spkid": "20005145",
+   "des": "5145",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.574687297345862,
+    "a": 20.28965436859272,
+    "q": 8.629447735424508,
+    "i": 24.76068786783861,
+    "om": 119.2863897155665,
+    "w": 354.7809055877317,
+    "ma": 136.5004029381056,
+    "tp": 2448543.1778748212,
+    "per": 33381.84992120905,
+    "n": 0.01078430347178798,
+    "ad": 31.94986100176094,
+    "epoch": 2461200.5
+   },
+   "condition_code": "1",
+   "data_arc": "14881",
+   "phys": {
+    "H": "7.07",
+    "diameter": "190",
+    "rot_per": "9.98",
+    "albedo": "0.044"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20005145.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "00762c799096665953236016ab2a234b9a556ef12ef6aec89f3e5d4216d4992f",
+    "solution": {
+     "orbit_id": "24",
+     "soln_date": "2024-10-11 16:28:19",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "24",
+    "soln_date": "2024-10-11 16:28:19",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     14086.284338050573,
+     14266.284338050573
+    ],
+    "tof": [
+     [
+      680.0,
+      1020.0
+     ],
+     [
+      4200.0,
+      6310.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     14176.2843381,
+     0.329711413015,
+     0.44935016292,
+     8.78281395594,
+     0.116972654305,
+     852.4764062,
+     4.23516771717,
+     7.5010719949,
+     0.143513734482,
+     5254.45788968
+    ]
+   },
+   "found": {
+    "launch": "2038-10-24",
+    "arrival": "2055-07-14",
+    "tof_days": 6107,
+    "c3": 77.14,
+    "dv_kms": 0.591,
+    "arrival_vinf": 8.7
+   }
+  },
+  "nessus": {
+   "key": "nessus",
+   "query": "7066",
+   "name": "7066 Nessus",
+   "fullname": "7066 Nessus (1993 HA2)",
+   "spkid": "20007066",
+   "des": "7066",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.5183868586909086,
+    "a": 24.50511638516284,
+    "q": 11.80198608040316,
+    "i": 15.65459788833251,
+    "om": 31.25704516888737,
+    "w": 170.3580626917882,
+    "ma": 102.1502944814468,
+    "tp": 2448628.027240385,
+    "per": 44308.14630968574,
+    "n": 0.008124916747449308,
+    "ad": 37.20824668992251,
+    "epoch": 2461200.5
+   },
+   "condition_code": "2",
+   "data_arc": "5999",
+   "phys": {
+    "H": "9.57"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20007066.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "8898c96ae82c9f5f321888b5d29dbb309ec8829c218198620b36eee99dc263f3",
+    "solution": {
+     "orbit_id": "10",
+     "soln_date": "2024-04-16 19:34:06",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "10",
+    "soln_date": "2024-04-16 19:34:06",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     14874.86078669161,
+     15054.86078669161
+    ],
+    "tof": [
+     [
+      700.0,
+      1050.0
+     ],
+     [
+      5060.0,
+      7590.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     14964.8607867,
+     0.498069846798,
+     0.480279902718,
+     7.77209476634,
+     0.0369260049572,
+     875.814282988,
+     4.81992671742,
+     2.32115003481,
+     0.0401170941061,
+     6325.25889928
+    ]
+   },
+   "found": {
+    "launch": "2040-12-20",
+    "arrival": "2060-09-07",
+    "tof_days": 7201,
+    "c3": 60.41,
+    "dv_kms": 1.112,
+    "arrival_vinf": 8.55
+   }
+  },
+  "29p": {
+   "key": "29p",
+   "query": "29P",
+   "name": "29P/Schwassmann\u2013Wachmann 1",
+   "fullname": "29P/Schwassmann-Wachmann 1",
+   "spkid": "1000079",
+   "des": "29P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.04479814451705345,
+    "a": 6.045976554592639,
+    "q": 5.775128023153281,
+    "i": 9.36477140871115,
+    "om": 312.3909165450346,
+    "w": 50.66270007179723,
+    "ma": 84.63508074083563,
+    "tp": 2458589.925905566,
+    "per": 5429.978561767271,
+    "n": 0.06629860429556327,
+    "ad": 6.316825086031997,
+    "epoch": 2459866.5
+   },
+   "condition_code": "0",
+   "data_arc": "5832",
+   "phys": {
+    "diameter": "60.4",
+    "albedo": "0.033"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000079.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "8a974b1fc7c14029daccd79599fda833e8a9289e3bf928f762325b796adc21ca",
+    "solution": {
+     "orbit_id": "K192/82",
+     "soln_date": "2025-04-14 15:28:00",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "K192/82",
+    "soln_date": "2025-04-14 15:28:00",
+    "epoch_jd": 2459866.5
+   },
+   "preset": {
+    "launch": [
+     10567.0,
+     10687.0
+    ],
+    "tof": [
+     [
+      800.0,
+      1480.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     10626.0688888,
+     0.620058738066,
+     0.499384589334,
+     8.33661752461,
+     0.001,
+     1141.14793666
+    ]
+   },
+   "found": {
+    "launch": "2029-02-03",
+    "arrival": "2032-03-20",
+    "tof_days": 1141,
+    "c3": 69.5,
+    "dv_kms": 0.711,
+    "arrival_vinf": 6.07
+   }
+  },
+  "arrokoth": {
+   "key": "arrokoth",
+   "query": "486958",
+   "name": "486958 Arrokoth",
+   "fullname": "486958 Arrokoth (2014 MU69)",
+   "spkid": "20486958",
+   "des": "486958",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.03555717645015258,
+    "a": 44.05257835991367,
+    "q": 42.48619305808604,
+    "i": 2.450613924655929,
+    "om": 159.0377267890618,
+    "w": 188.8507463365642,
+    "ma": 310.9839309924138,
+    "tp": 2475741.4038730534,
+    "per": 106796.1078945169,
+    "n": 0.003370909362685521,
+    "ad": 45.61896366174129,
+    "epoch": 2461200.5
+   },
+   "condition_code": "4",
+   "data_arc": "1500",
+   "phys": {
+    "H": "11.06",
+    "rot_per": "15.918"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20486958.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "5b86bbc63f690b67f8fc0b6c15f567ab68d80cb0861b184042b86f07fbc50d19",
+    "solution": {
+     "orbit_id": "3",
+     "soln_date": "2024-02-21 21:21:36",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "3",
+    "soln_date": "2024-02-21 21:21:36",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     14479.322802749433,
+     14659.322802749433
+    ],
+    "tof": [
+     [
+      670.0,
+      1010.0
+     ],
+     [
+      7540.0,
+      11300.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     14569.3228027,
+     0.410420740361,
+     0.449181452956,
+     8.13203032321,
+     0.0511501416594,
+     840.109736637,
+     -1.50375068064,
+     10.344238946,
+     0.0939861775241,
+     9420.65518944
+    ]
+   },
+   "found": {
+    "launch": "2039-11-21",
+    "arrival": "2067-12-25",
+    "tof_days": 10261,
+    "c3": 66.13,
+    "dv_kms": 1.094,
+    "arrival_vinf": 5.78
+   }
+  },
+  "eris": {
+   "key": "eris",
+   "query": "136199",
+   "name": "136199 Eris",
+   "fullname": "136199 Eris (2003 UB313)",
+   "spkid": "20136199",
+   "des": "136199",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.4382385347971672,
+    "a": 67.93394687853566,
+    "q": 38.16267353549761,
+    "i": 43.9258279471791,
+    "om": 36.00477044417249,
+    "w": 150.7949235840312,
+    "ma": 211.774434275007,
+    "tp": 2545407.716847013,
+    "per": 204516.6629430732,
+    "n": 0.001760247770619088,
+    "ad": 97.70522022157373,
+    "epoch": 2461200.5
+   },
+   "condition_code": "3",
+   "data_arc": "26089",
+   "phys": {
+    "H": "-1.26",
+    "rot_per": "25.9"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20136199.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "feab2ffcb89227956814679e22c834576202e6b6b83f7a5b34ba0d77d7b5e231",
+    "solution": {
+     "orbit_id": "103",
+     "soln_date": "2026-06-06 21:06:42",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "103",
+    "soln_date": "2026-06-06 21:06:42",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     15273.199665529222,
+     15453.199665529222
+    ],
+    "tof": [
+     [
+      500.0,
+      750.0
+     ],
+     [
+      8320.0,
+      12480.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     15363.1996655,
+     0.591458757644,
+     0.501352555648,
+     8.31510131777,
+     0.00718402405681,
+     622.078332879,
+     -1.54098965059,
+     2.13699653679,
+     0.00361179172581,
+     10397.0346885
+    ]
+   },
+   "found": {
+    "launch": "2042-01-23",
+    "arrival": "2072-03-25",
+    "tof_days": 11019,
+    "c3": 69.14,
+    "dv_kms": 1.083,
+    "arrival_vinf": 14.84
+   }
+  },
+  "haumea": {
+   "key": "haumea",
+   "query": "136108",
+   "name": "136108 Haumea",
+   "fullname": "136108 Haumea (2003 EL61)",
+   "spkid": "20136108",
+   "des": "136108",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1944430148898797,
+    "a": 43.06029023650952,
+    "q": 34.68751758088936,
+    "i": 28.20847393040364,
+    "om": 121.7860561329425,
+    "w": 240.6905472508661,
+    "ma": 223.2104118812299,
+    "tp": 2500416.599615283,
+    "per": 103208.1173403618,
+    "n": 0.003488097731816818,
+    "ad": 51.43306289212968,
+    "epoch": 2461200.5
+   },
+   "condition_code": "1",
+   "data_arc": "25956",
+   "phys": {
+    "H": "0.14",
+    "rot_per": "3.9154"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20136108.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "6ed0d504c783ffbdbe25e5f4c9b09a7ff5b3c6008a8dbb418cb23599956035db",
+    "solution": {
+     "orbit_id": "132",
+     "soln_date": "2026-06-06 21:06:04",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "132",
+    "soln_date": "2026-06-06 21:06:04",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     13292.131143688013,
+     13472.131143688013
+    ],
+    "tof": [
+     [
+      500.0,
+      750.0
+     ],
+     [
+      8320.0,
+      12480.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     13382.1311437,
+     0.162326712093,
+     0.456912252053,
+     8.50783501031,
+     0.0135328359439,
+     628.231336569,
+     5.89804701843,
+     8.14008349733,
+     0.0889794321337,
+     10398.7241221
+    ]
+   },
+   "found": {
+    "launch": "2036-08-21",
+    "arrival": "2066-10-30",
+    "tof_days": 11027,
+    "c3": 72.38,
+    "dv_kms": 1.179,
+    "arrival_vinf": 6.09
+   }
+  },
+  "makemake": {
+   "key": "makemake",
+   "query": "136472",
+   "name": "136472 Makemake",
+   "fullname": "136472 Makemake (2005 FY9)",
+   "spkid": "20136472",
+   "des": "136472",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.1588889953992523,
+    "a": 45.57093317300052,
+    "q": 38.33021338173601,
+    "i": 29.02785603743067,
+    "om": 79.2948338209406,
+    "w": 297.0922733397207,
+    "ma": 169.9379962048232,
+    "tp": 2408158.6940986165,
+    "per": 112364.8068762869,
+    "n": 0.003203850120050116,
+    "ad": 52.81165296426503,
+    "epoch": 2461200.5
+   },
+   "condition_code": "1",
+   "data_arc": "25999",
+   "phys": {
+    "H": "-0.25",
+    "rot_per": "22.8266"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20136472.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "d6d087b179002ca7cb5d27e787d335980ef73ad0d365c9fae55b390bb1d181bc",
+    "solution": {
+     "orbit_id": "130",
+     "soln_date": "2026-06-06 21:09:02",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "130",
+    "soln_date": "2026-06-06 21:09:02",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     12891.575853509345,
+     13071.575853509345
+    ],
+    "tof": [
+     [
+      510.0,
+      760.0
+     ],
+     [
+      8320.0,
+      12480.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     12981.5758535,
+     0.0684451410715,
+     0.52134289188,
+     8.1451977368,
+     0.00604195825055,
+     636.646261937,
+     -0.436083995686,
+     5.7084710647,
+     0.109510323906,
+     10400.0
+    ]
+   },
+   "found": {
+    "launch": "2035-07-17",
+    "arrival": "2065-10-04",
+    "tof_days": 11037,
+    "c3": 66.34,
+    "dv_kms": 1.346,
+    "arrival_vinf": 7.15
+   }
+  },
+  "sedna": {
+   "key": "sedna",
+   "query": "90377",
+   "name": "90377 Sedna",
+   "fullname": "90377 Sedna (2003 VB12)",
+   "spkid": "20090377",
+   "des": "90377",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.8598824585187618,
+    "a": 543.7195289104732,
+    "q": 76.18464364627253,
+    "i": 11.92527582847476,
+    "om": 144.5061662673739,
+    "w": 311.0987725939751,
+    "ma": 358.5956944005428,
+    "tp": 2479264.7506871386,
+    "per": 4630851.183590915,
+    "n": 7.773948799642578e-05,
+    "ad": 1011.254414174674,
+    "epoch": 2461200.5
+   },
+   "condition_code": "1",
+   "data_arc": "12939",
+   "phys": {
+    "H": "1.50",
+    "rot_per": "10.273"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20090377.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "0ba01074a5b50c2aa87ab14ff36a318a2976694be8cd9862641edb1f70a92387",
+    "solution": {
+     "orbit_id": "51",
+     "soln_date": "2026-06-06 14:12:24",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "51",
+    "soln_date": "2026-06-06 14:12:24",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     11281.205908624957,
+     11461.205908624957
+    ],
+    "tof": [
+     [
+      490.0,
+      730.0
+     ],
+     [
+      8320.0,
+      12480.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     11371.2059086,
+     0.668663124526,
+     0.517536485216,
+     7.43052695619,
+     0.0226304773798,
+     607.597059649,
+     3.6911822012,
+     1.26909410901,
+     0.0885453496943,
+     10400.0
+    ]
+   },
+   "found": {
+    "launch": "2031-02-18",
+    "arrival": "2061-04-08",
+    "tof_days": 11008,
+    "c3": 55.21,
+    "dv_kms": 1.992,
+    "arrival_vinf": 12.51
+   }
+  },
+  "quaoar": {
+   "key": "quaoar",
+   "query": "50000",
+   "name": "50000 Quaoar",
+   "fullname": "50000 Quaoar (2002 LM60)",
+   "spkid": "20050000",
+   "des": "50000",
+   "kind": "asteroid",
+   "elements": {
+    "e": 0.03520019261837198,
+    "a": 43.15617622670811,
+    "q": 41.63707051085558,
+    "i": 7.991575800732639,
+    "om": 188.9191248092036,
+    "w": 163.209046106457,
+    "ma": 292.8487574842713,
+    "tp": 2480516.3763147406,
+    "per": 103553.0425468722,
+    "n": 0.003476479214379914,
+    "ad": 44.67528194256064,
+    "epoch": 2461200.5
+   },
+   "condition_code": "0",
+   "data_arc": "25997",
+   "phys": {
+    "H": "2.41",
+    "rot_per": "8.84"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "20050000.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-22",
+    "sha256": "3343dc87b5f32f1603f30432dbfc4079d07c56ef273dce69589af483021e5aef",
+    "solution": {
+     "orbit_id": "52",
+     "soln_date": "2026-10-09 09:29:33",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "52",
+    "soln_date": "2026-10-09 09:29:33",
+    "epoch_jd": 2461200.5
+   },
+   "preset": {
+    "launch": [
+     14086.801357755527,
+     14266.801357755527
+    ],
+    "tof": [
+     [
+      720.0,
+      1080.0
+     ],
+     [
+      7970.0,
+      11950.0
+     ]
+    ],
+    "flybys": [
+     "Jupiter"
+    ],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     14176.8013578,
+     0.332386465566,
+     0.48446853891,
+     8.67855212787,
+     0.108968015352,
+     902.072472594,
+     -1.08654866959,
+     5.92223376856,
+     0.128754187393,
+     9960.95942664
+    ]
+   },
+   "found": {
+    "launch": "2038-10-24",
+    "arrival": "2068-07-21",
+    "tof_days": 10863,
+    "c3": 75.32,
+    "dv_kms": 0.641,
+    "arrival_vinf": 5.31
+   }
+  },
+  "oumuamua": {
+   "key": "oumuamua",
+   "query": "1I",
+   "name": "1I/\u02bbOumuamua",
+   "fullname": "'Oumuamua (A/2017 U1)",
+   "spkid": "50788063",
+   "des": "2017 U1",
+   "kind": "asteroid",
+   "elements": {
+    "e": 1.201133796102373,
+    "a": -1.27234500742808,
+    "q": 0.2559115812959116,
+    "i": 122.7417062847286,
+    "om": 24.59690955523242,
+    "w": 241.8105360304898,
+    "ma": 51.1576197938249,
+    "tp": 2458006.0073213754,
+    "n": 0.6867469493413392,
+    "epoch": 2458080.5
+   },
+   "condition_code": "None",
+   "data_arc": "80",
+   "phys": {
+    "H": "22.08",
+    "rot_per": "7.937"
+   },
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "50788063.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     518011200.0,
+     1009800000.0
+    ],
+    "coverage_utc": [
+     "2016-06-01",
+     "2032-01-01"
+    ],
+    "samples": 581,
+    "interpolation_km": 0.068,
+    "retrieved": "2026-12-22",
+    "sha256": "3da4767c00feeb387172594faffd9872a69a46ea21cd4cbd8d45ea4a7df4aa28",
+    "solution": {
+     "orbit_id": "16",
+     "soln_date": "2018-06-26 12:17:57",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "16",
+    "soln_date": "2018-06-26 12:17:57",
+    "epoch_jd": 2458080.5
+   },
+   "preset": {
+    "launch": [
+     6186.625,
+     6306.625
+    ],
+    "tof": [
+     [
+      180.0,
+      320.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 4.0,
+    "x": [
+     6227.05481977,
+     0.853091106328,
+     0.0655271700981,
+     2.97223263659,
+     0.0790385988082,
+     266.845953797
+    ],
+    "note": "1I/\u02bbOumuamua has left. The window shown is the one before its closest approach to the Sun in September 2017."
+   },
+   "found": {
+    "launch": "2017-01-18",
+    "arrival": "2017-10-11",
+    "tof_days": 267,
+    "c3": 8.83,
+    "dv_kms": 0.0,
+    "arrival_vinf": 62.57
+   }
+  },
+  "borisov": {
+   "key": "borisov",
+   "query": "2I",
+   "name": "2I/Borisov",
+   "fullname": "C/2019 Q4 (Borisov)",
+   "spkid": "1003639",
+   "des": "2019 Q4",
+   "kind": "comet",
+   "elements": {
+    "e": 3.356475782676596,
+    "a": -0.8514922551937886,
+    "q": 2.006520878500843,
+    "i": 44.05264247909138,
+    "om": 308.1477292269942,
+    "w": 209.1236864378081,
+    "ma": 34.4294703072178,
+    "tp": 2458826.052845906,
+    "n": 1.254391263639903,
+    "epoch": 2458853.5
+   },
+   "condition_code": "None",
+   "data_arc": "584",
+   "phys": {},
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1003639.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     549547200.0,
+     1072958400.0
+    ],
+    "coverage_utc": [
+     "2017-06-01",
+     "2034-01-01"
+    ],
+    "samples": 400,
+    "interpolation_km": 0.1,
+    "retrieved": "2026-12-22",
+    "sha256": "ea1e100c61133121a0bd027486980a85f6c65e66cd4a4accd82505ffca35ce73",
+    "solution": {
+     "orbit_id": "54",
+     "soln_date": "2024-06-24 15:49:04",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "54",
+    "soln_date": "2024-06-24 15:49:04",
+    "epoch_jd": 2458853.5
+   },
+   "preset": {
+    "launch": [
+     6706.875,
+     6826.875
+    ],
+    "tof": [
+     [
+      330.0,
+      610.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 6.5,
+    "x": [
+     6767.1350723,
+     0.0528296582396,
+     0.490353985088,
+     5.47164872433,
+     0.246649141773,
+     471.426696004
+    ],
+    "note": "2I/Borisov has left. The window shown is the one before its closest approach to the Sun in December 2019."
+   },
+   "found": {
+    "launch": "2018-07-12",
+    "arrival": "2019-10-26",
+    "tof_days": 471,
+    "c3": 29.94,
+    "dv_kms": 0.0,
+    "arrival_vinf": 33.05
+   }
+  },
+  "3i_atlas": {
+   "key": "3i_atlas",
+   "query": "3I",
+   "name": "3I/ATLAS",
+   "fullname": "C/2025 N1 (ATLAS)",
+   "spkid": "1004083",
+   "des": "2025 N1",
+   "kind": "comet",
+   "elements": {
+    "e": 6.123467394525528,
+    "a": -0.2638835217034532,
+    "q": 1.351998619400212,
+    "i": 175.2403121571192,
+    "om": 323.0251782090054,
+    "w": 128.7969426041922,
+    "ma": 2636.10924225336,
+    "tp": 2460977.941795881,
+    "n": 7.270858064454297,
+    "epoch": 2461340.5
+   },
+   "condition_code": "None",
+   "data_arc": "378",
+   "phys": {},
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1004083.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     757339200.0,
+     1262260800.0
+    ],
+    "coverage_utc": [
+     "2024-01-01",
+     "2040-01-01"
+    ],
+    "samples": 443,
+    "interpolation_km": 0.218,
+    "retrieved": "2026-12-22",
+    "sha256": "edbf358233615fbec2ec1029dc76b038435009d0b1b1c7a695046bbb99d09e36",
+    "solution": {
+     "orbit_id": "55",
+     "soln_date": "2026-10-21 09:51:09",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "55",
+    "soln_date": "2026-10-21 09:51:09",
+    "epoch_jd": 2461340.5
+   },
+   "preset": {
+    "launch": [
+     8924.050000000017,
+     9044.050000000017
+    ],
+    "tof": [
+     [
+      310.0,
+      570.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 5.0,
+    "x": [
+     8976.69465278,
+     0.107019660303,
+     0.786300117163,
+     4.40072324243,
+     0.266861964363,
+     451.84583032
+    ],
+    "note": "3I/ATLAS is leaving at 58 km/s. The window shown is the one before its closest approach to the Sun in October 2025."
+   },
+   "found": {
+    "launch": "2024-07-29",
+    "arrival": "2025-10-24",
+    "tof_days": 452,
+    "c3": 19.37,
+    "dv_kms": 0.0,
+    "arrival_vinf": 92.26
+   }
+  },
+  "oterma": {
+   "key": "oterma",
+   "query": "39P",
+   "name": "39P/Oterma",
+   "fullname": "39P/Oterma",
+   "spkid": "1000177",
+   "des": "39P",
+   "kind": "comet",
+   "elements": {
+    "e": 0.2284123245383775,
+    "a": 7.403325118179799,
+    "q": 5.712314418622992,
+    "i": 1.478237003763243,
+    "om": 303.6355887080981,
+    "w": 89.7043305431787,
+    "ma": 210.8024450354695,
+    "tp": 2460043.783929926,
+    "per": 7357.642121107591,
+    "n": 0.04892871847724593,
+    "ad": 9.094335817736606,
+    "epoch": 2456994.5
+   },
+   "condition_code": "0",
+   "data_arc": "29851",
+   "phys": {},
+   "ephemeris": {
+    "source": "JPL Horizons state vectors (SPK type 13 written by halo)",
+    "kernel": "1000177.bsp",
+    "frame": "ECLIPJ2000",
+    "center": "SUN",
+    "time_scale": "TDB",
+    "coverage": [
+     849355200.0,
+     2366539200.0
+    ],
+    "coverage_utc": [
+     "2026-12-01",
+     "2075-01-01"
+    ],
+    "samples": 879,
+    "interpolation_km": 0.126,
+    "retrieved": "2026-12-23",
+    "sha256": "b147c89cc6effd3521a8ba88e54627e3d0e917ba3b8495d70a8badb5e537e1c6",
+    "solution": {
+     "orbit_id": "24",
+     "soln_date": "2024-01-16 15:22:33",
+     "source": "JPL"
+    }
+   },
+   "screening": {
+    "source": "SBDB osculating elements (two-body)",
+    "orbit_id": "24",
+    "soln_date": "2024-01-16 15:22:33",
+    "epoch_jd": 2456994.5
+   },
+   "preset": {
+    "launch": [
+     15112.0,
+     15232.0
+    ],
+    "tof": [
+     [
+      800.0,
+      1480.0
+     ]
+    ],
+    "flybys": [],
+    "arrival": "Flyby",
+    "vinf_max": 10.0,
+    "x": [
+     15171.1119152,
+     0.0618923372154,
+     0.499556811374,
+     8.33488914545,
+     0.001,
+     1144.59169331
+    ]
+   },
+   "found": {
+    "launch": "2041-07-15",
+    "arrival": "2044-09-01",
+    "tof_days": 1145,
+    "c3": 69.47,
+    "dv_kms": 1.162,
+    "arrival_vinf": 6.13
+   }
+  }
+ }
+}

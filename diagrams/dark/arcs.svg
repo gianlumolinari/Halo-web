@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="148.167mm" height="70.5556mm"
+ viewBox="0 0 420 200"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="none" stroke="#687388" stroke-opacity="1" stroke-dasharray="3.6,3.6" stroke-dashoffset="0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="182,108 181.942,106.104 181.769,104.21 181.481,102.323 181.077,100.444 180.56,98.5775 179.93,96.7255 179.187,94.891 178.333,93.077 177.369,91.2863 176.297,89.5217 175.118,87.786 173.835,86.0818 172.448,84.4118 170.961,82.7787 169.376,81.185 167.695,79.6331 165.921,78.1255 164.056,76.6645 162.104,75.2525 160.067,73.8916 157.949,72.584 155.753,71.3317 153.482,70.1366 151.14,69.0006 148.732,67.9256 146.259,66.9131 143.727,65.9647 141.139,65.082 138.499,64.2663 135.811,63.5189 133.08,62.8409 130.31,62.2335 127.505,61.6975 124.67,61.2338 121.809,60.8431 118.926,60.5261 116.026,60.2831 113.113,60.1147 110.193,60.0211 107.269,60.0023 104.346,60.0585 101.429,60.1896 98.5223,60.3953 95.6303,60.6754 92.7576,61.0293 89.9087,61.4566 87.088,61.9565 84.3,62.5283 81.549,63.1712 78.8393,63.884 76.1752,64.6657 73.5607,65.5151 71,66.4308 68.4971,67.4114 66.0558,68.4554 63.6801,69.5611 61.3735,70.7269 59.1397,71.9508 56.9823,73.231 54.9045,74.5656 52.9096,75.9523 51.0007,77.389 49.1808,78.8736 47.4527,80.4036 45.8192,81.9768 44.2828,83.5905 42.8458,85.2424 41.5106,86.9298 40.2792,88.6501 39.1536,90.4006 38.1354,92.1786 37.2263,93.9813 36.4278,95.8059 35.7409,97.6495 35.1669,99.5093 34.7067,101.382 34.3608,103.266 34.13,105.156 34.0144,107.052 34.0144,108.948 34.13,110.844 34.3608,112.734 34.7067,114.618 35.1669,116.491 35.7409,118.351 36.4278,120.194 37.2263,122.019 38.1354,123.821 39.1536,125.599 40.2792,127.35 41.5106,129.07 42.8458,130.758 44.2828,132.409 45.8192,134.023 47.4527,135.596 49.1808,137.126 51.0007,138.611 52.9096,140.048 54.9045,141.434 56.9823,142.769 59.1397,144.049 61.3735,145.273 63.6801,146.439 66.0558,147.545 68.4971,148.589 71,149.569 73.5607,150.485 76.1752,151.334 78.8393,152.116 81.549,152.829 84.3,153.472 87.088,154.043 89.9087,154.543 92.7576,154.971 95.6303,155.325 98.5223,155.605 101.429,155.81 104.346,155.941 107.269,155.998 110.193,155.979 113.113,155.885 116.026,155.717 118.926,155.474 121.809,155.157 124.67,154.766 127.505,154.303 130.31,153.767 133.08,153.159 135.811,152.481 138.499,151.734 141.139,150.918 143.727,150.035 146.259,149.087 148.732,148.074 151.14,146.999 153.482,145.863 155.753,144.668 157.949,143.416 160.067,142.108 162.104,140.747 164.056,139.335 165.921,137.875 167.695,136.367 169.376,134.815 170.961,133.221 172.448,131.588 173.835,129.918 175.118,128.214 176.297,126.478 177.369,124.714 178.333,122.923 179.187,121.109 179.93,119.275 180.56,117.422 181.077,115.556 181.481,113.677 181.769,111.79 181.942,109.896 182,108 " />
+</g>
+
+<g fill="#e0a526" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="84" cy="108" r="8"/>
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="177.514,91.5409 176.815,90.3343 176.082,89.1359 175.314,87.9459 174.512,86.7643 173.675,85.5912 172.803,84.4266 171.896,83.2709 170.954,82.124 169.977,80.9861 168.965,79.8574 167.917,78.7381 166.833,77.6283 165.713,76.5284 164.556,75.4385 163.363,74.359 162.133,73.2901 160.866,72.232 159.561,71.1853 158.218,70.1502 156.837,69.1271 155.418,68.1164 153.959,67.1186 152.462,66.1342 150.925,65.1635 149.348,64.2073 147.731,63.2659 146.074,62.34 144.376,61.4302 142.637,60.5371 140.857,59.6614 139.035,58.8037 137.172,57.9649 135.267,57.1455 133.32,56.3464 131.331,55.5685 129.301,54.8124 127.227,54.079 125.112,53.3693 122.955,52.6841 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="177.514" cy="91.5409" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="122.955,52.6841 120.782,60.7215 " />
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="120.782,60.7215 118.819,60.5212 116.847,60.3659 114.868,60.2557 112.886,60.1908 110.902,60.1712 108.921,60.1969 106.943,60.2678 104.973,60.3838 103.013,60.5447 101.065,60.7501 99.1332,60.9997 97.2192,61.2931 95.326,61.6298 93.4561,62.0091 91.6123,62.4305 89.7969,62.8932 88.0127,63.3965 86.2619,63.9395 84.5472,64.5213 82.8707,65.1409 81.2348,65.7974 79.6417,66.4897 78.0937,67.2165 76.5927,67.9767 75.1409,68.7691 73.7402,69.5923 72.3925,70.445 71.0995,71.3257 69.863,72.2331 68.6846,73.1655 67.5658,74.1215 66.5081,75.0995 65.5127,76.0978 64.5809,77.1148 63.7139,78.1488 62.9128,79.1981 62.1783,80.2609 61.5114,81.3354 60.9127,82.4199 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="120.782" cy="60.7215" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="60.9127,82.4199 51.2683,77.1806 " />
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="51.2683,77.1806 50.0066,78.1763 48.7733,79.1874 47.5683,80.2137 46.3919,81.2552 45.2442,82.312 44.1253,83.384 43.0356,84.4712 41.9752,85.5737 40.9445,86.6915 39.9438,87.8246 38.9734,88.973 38.0337,90.1367 37.1252,91.3159 36.2483,92.5104 35.4035,93.7204 34.5914,94.9458 33.8124,96.1867 33.0673,97.4431 32.3567,98.715 31.6812,100.002 31.0416,101.305 30.4386,102.623 29.873,103.957 29.3456,105.305 28.8573,106.669 28.4089,108.048 28.0014,109.442 27.6357,110.851 27.3128,112.274 27.0337,113.712 26.7994,115.164 26.611,116.63 26.4695,118.11 26.376,119.603 26.3317,121.109 26.3377,122.628 26.3952,124.16 26.5053,125.703 26.6691,127.257 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="51.2683" cy="77.1806" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="26.6691,127.257 38.4864,124.459 " />
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="38.4864,124.459 39.2004,125.662 39.9791,126.847 40.8213,128.014 41.7258,129.16 42.6914,130.284 43.7166,131.384 44.8001,132.46 45.94,133.508 47.1349,134.529 48.383,135.52 49.6823,136.481 51.031,137.409 52.4271,138.305 53.8685,139.165 55.353,139.991 56.8784,140.779 58.4425,141.53 60.0428,142.242 61.677,142.914 63.3426,143.546 65.037,144.137 66.7578,144.685 68.5022,145.192 70.2677,145.655 72.0515,146.074 73.8509,146.449 75.6632,146.78 77.4856,147.066 79.3152,147.307 81.1494,147.503 82.9852,147.653 84.8198,147.758 86.6503,147.818 88.4741,147.833 90.2881,147.803 92.0896,147.729 93.8758,147.61 95.6438,147.447 97.391,147.241 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="38.4864" cy="124.459" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="97.391,147.241 95.2181,155.279 " />
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="95.2181,155.279 97.1784,155.489 99.145,155.677 101.118,155.84 103.096,155.981 105.081,156.097 107.072,156.189 109.068,156.258 111.071,156.302 113.078,156.322 115.091,156.318 117.11,156.289 119.133,156.235 121.162,156.156 123.195,156.051 125.233,155.921 127.275,155.764 129.322,155.581 131.372,155.372 133.425,155.135 135.481,154.871 137.541,154.579 139.602,154.258 141.665,153.909 143.729,153.531 145.795,153.124 147.86,152.686 149.925,152.218 151.988,151.719 154.05,151.189 156.11,150.626 158.165,150.032 160.217,149.405 162.263,148.744 164.304,148.05 166.337,147.322 168.362,146.559 170.377,145.761 172.383,144.928 174.376,144.059 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="95.2181" cy="155.279" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="174.376,144.059 164.732,138.819 " />
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="164.732,138.819 165.98,137.817 167.174,136.787 168.31,135.73 169.388,134.649 170.406,133.545 171.363,132.419 172.257,131.272 173.087,130.108 173.852,128.926 174.552,127.729 175.184,126.519 175.75,125.297 176.247,124.066 176.675,122.825 177.035,121.579 177.325,120.328 177.545,119.074 177.695,117.819 177.776,116.565 177.787,115.313 177.728,114.066 177.601,112.825 177.404,111.592 177.14,110.369 176.808,109.157 176.409,107.959 175.944,106.775 175.415,105.608 174.822,104.46 174.166,103.332 173.449,102.225 172.672,101.142 171.837,100.084 170.945,99.0521 169.998,98.0481 168.998,97.0734 167.946,96.1294 166.845,95.2175 165.696,94.339 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<circle cx="164.732" cy="138.819" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="165.696,94.339 177.514,91.5409 " />
+</g>
+
+<g fill="none" stroke="#ef6a5f" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#ef6a5f" fill-opacity="1" stroke="none" xml:space="preserve" x="51.2031" y="27.96" font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+ >initial guess: defects</text>
+</g>
+
+<g fill="none" stroke="#687388" stroke-opacity="1" stroke-dasharray="3.6,3.6" stroke-dashoffset="0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="386,108 385.942,106.104 385.769,104.21 385.481,102.323 385.077,100.444 384.56,98.5775 383.93,96.7255 383.187,94.891 382.333,93.077 381.369,91.2863 380.297,89.5217 379.118,87.786 377.835,86.0818 376.448,84.4118 374.961,82.7787 373.376,81.185 371.695,79.6331 369.921,78.1255 368.056,76.6645 366.104,75.2525 364.067,73.8916 361.949,72.584 359.753,71.3317 357.482,70.1366 355.14,69.0006 352.732,67.9256 350.259,66.9131 347.727,65.9647 345.139,65.082 342.499,64.2663 339.811,63.5189 337.08,62.8409 334.31,62.2335 331.505,61.6975 328.67,61.2338 325.809,60.8431 322.926,60.5261 320.026,60.2831 317.113,60.1147 314.193,60.0211 311.269,60.0023 308.346,60.0585 305.429,60.1896 302.522,60.3953 299.63,60.6754 296.758,61.0293 293.909,61.4566 291.088,61.9565 288.3,62.5283 285.549,63.1712 282.839,63.884 280.175,64.6657 277.561,65.5151 275,66.4308 272.497,67.4114 270.056,68.4554 267.68,69.5611 265.373,70.7269 263.14,71.9508 260.982,73.231 258.904,74.5656 256.91,75.9523 255.001,77.389 253.181,78.8736 251.453,80.4036 249.819,81.9768 248.283,83.5905 246.846,85.2424 245.511,86.9298 244.279,88.6501 243.154,90.4006 242.135,92.1786 241.226,93.9813 240.428,95.8059 239.741,97.6495 239.167,99.5093 238.707,101.382 238.361,103.266 238.13,105.156 238.014,107.052 238.014,108.948 238.13,110.844 238.361,112.734 238.707,114.618 239.167,116.491 239.741,118.351 240.428,120.194 241.226,122.019 242.135,123.821 243.154,125.599 244.279,127.35 245.511,129.07 246.846,130.758 248.283,132.409 249.819,134.023 251.453,135.596 253.181,137.126 255.001,138.611 256.91,140.048 258.904,141.434 260.982,142.769 263.14,144.049 265.373,145.273 267.68,146.439 270.056,147.545 272.497,148.589 275,149.569 277.561,150.485 280.175,151.334 282.839,152.116 285.549,152.829 288.3,153.472 291.088,154.043 293.909,154.543 296.758,154.971 299.63,155.325 302.522,155.605 305.429,155.81 308.346,155.941 311.269,155.998 314.193,155.979 317.113,155.885 320.026,155.717 322.926,155.474 325.809,155.157 328.67,154.766 331.505,154.303 334.31,153.767 337.08,153.159 339.811,152.481 342.499,151.734 345.139,150.918 347.727,150.035 350.259,149.087 352.732,148.074 355.14,146.999 357.482,145.863 359.753,144.668 361.949,143.416 364.067,142.108 366.104,140.747 368.056,139.335 369.921,137.875 371.695,136.367 373.376,134.815 374.961,133.221 376.448,131.588 377.835,129.918 379.118,128.214 380.297,126.478 381.369,124.714 382.333,122.923 383.187,121.109 383.93,119.275 384.56,117.422 385.077,115.556 385.481,113.677 385.769,111.79 385.942,109.896 386,108 " />
+</g>
+
+<g fill="#e0a526" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<circle cx="288" cy="108" r="8"/>
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="382.806,91.2349 381.908,90.0537 380.962,88.8919 379.971,87.7501 378.937,86.6284 377.863,85.527 376.749,84.446 375.6,83.3855 374.416,82.3452 373.2,81.3251 371.952,80.3249 370.675,79.3443 369.37,78.3832 368.039,77.4412 366.681,76.5181 365.299,75.6135 363.892,74.7273 362.461,73.8591 361.007,73.009 359.53,72.1767 358.029,71.3623 356.506,70.5659 354.959,69.7875 353.389,69.0276 351.796,68.2864 350.178,67.5644 348.537,66.8621 346.872,66.1803 345.181,65.5198 343.466,64.8814 341.727,64.2662 339.962,63.6751 338.173,63.1094 336.358,62.5704 334.52,62.0592 332.658,61.5774 330.772,61.1262 328.864,60.7072 326.934,60.3218 324.985,59.9714 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<circle cx="382.806" cy="91.2349" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="324.985,59.9714 323.016,59.6574 321.03,59.3813 319.028,59.1445 317.013,58.9482 314.986,58.7936 312.95,58.6819 310.907,58.6141 308.859,58.5912 306.81,58.614 304.762,58.683 302.718,58.7988 300.681,58.9618 298.654,59.1721 296.64,59.4298 294.643,59.7347 292.664,60.0866 290.708,60.485 288.777,60.9291 286.873,61.4182 285.001,61.9514 283.161,62.5274 281.357,63.1451 279.591,63.8031 277.864,64.4997 276.18,65.2335 274.538,66.0027 272.942,66.8054 271.391,67.6399 269.887,68.5042 268.431,69.3963 267.022,70.3144 265.661,71.2564 264.349,72.2204 263.084,73.2045 261.866,74.2069 260.694,75.2257 259.568,76.2593 258.486,77.306 257.448,78.3644 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<circle cx="324.985" cy="59.9714" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="257.448,78.3644 256.45,79.433 255.493,80.5106 254.575,81.596 253.693,82.6883 252.847,83.7865 252.033,84.89 251.252,85.9982 250.5,87.1107 249.777,88.2272 249.081,89.3475 248.41,90.4717 247.764,91.5997 247.141,92.732 246.54,93.8686 245.961,95.0102 245.402,96.1571 244.865,97.3098 244.349,98.4689 243.853,99.6351 243.379,100.809 242.927,101.991 242.498,103.182 242.094,104.382 241.716,105.592 241.365,106.812 241.043,108.043 240.753,109.284 240.496,110.537 240.276,111.8 240.094,113.073 239.953,114.357 239.857,115.65 239.807,116.952 239.807,118.263 239.859,119.58 239.966,120.904 240.131,122.232 240.356,123.563 240.644,124.895 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<circle cx="257.448" cy="78.3644" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="240.644,124.895 240.997,126.227 241.418,127.557 241.908,128.882 242.469,130.2 243.102,131.509 243.808,132.806 244.589,134.089 245.445,135.356 246.377,136.603 247.383,137.829 248.464,139.03 249.619,140.203 250.847,141.348 252.147,142.46 253.516,143.537 254.953,144.578 256.456,145.58 258.021,146.541 259.647,147.459 261.329,148.332 263.065,149.159 264.851,149.939 266.684,150.67 268.559,151.352 270.472,151.983 272.42,152.564 274.398,153.094 276.403,153.572 278.431,154 280.477,154.377 282.537,154.704 284.608,154.982 286.686,155.212 288.767,155.395 290.849,155.532 292.927,155.625 295,155.675 297.064,155.685 299.116,155.655 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<circle cx="240.644" cy="124.895" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="299.116,155.655 301.156,155.587 303.181,155.484 305.188,155.348 307.178,155.18 309.149,154.983 311.099,154.758 313.03,154.508 314.939,154.233 316.828,153.937 318.695,153.62 320.543,153.284 322.371,152.93 324.179,152.561 325.97,152.176 327.743,151.777 329.5,151.365 331.242,150.94 332.97,150.503 334.685,150.055 336.388,149.594 338.08,149.122 339.762,148.638 341.436,148.142 343.101,147.633 344.759,147.111 346.409,146.575 348.052,146.024 349.688,145.457 351.317,144.874 352.939,144.273 354.552,143.653 356.156,143.013 357.749,142.351 359.331,141.668 360.9,140.961 362.453,140.23 363.989,139.473 365.506,138.69 367.001,137.879 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<circle cx="299.116" cy="155.655" r="3.4"/>
+</g>
+
+<g fill="none" stroke="#3d8bff" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="367.001,137.879 368.472,137.041 369.916,136.175 371.329,135.279 372.71,134.355 374.054,133.401 375.36,132.418 376.623,131.405 377.84,130.364 379.009,129.294 380.127,128.196 381.189,127.072 382.195,125.922 383.14,124.746 384.022,123.548 384.839,122.327 385.588,121.086 386.268,119.826 386.877,118.549 387.412,117.257 387.874,115.951 388.261,114.634 388.572,113.308 388.807,111.975 388.965,110.637 389.047,109.296 389.053,107.953 388.983,106.612 388.84,105.274 388.622,103.941 388.333,102.615 387.974,101.297 387.546,99.9893 387.051,98.6934 386.492,97.4107 385.87,96.1424 385.188,94.8897 384.448,93.6536 383.654,92.4351 382.806,91.2349 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<circle cx="367.001" cy="137.879" r="3.4"/>
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="#2fb574" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#2fb574" fill-opacity="1" stroke="none" xml:space="preserve" x="251.719" y="27.96" font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+ >corrected: continuous</text>
+</g>
+
+<g fill="none" stroke="#e6eaf2" stroke-opacity="1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="200,108 218,108 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="224,108 215,104.4 215,111.6 " />
+</g>
+
+<g fill="#e6eaf2" fill-opacity="1" stroke="#687388" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#687388" fill-opacity="1" stroke="none" xml:space="preserve" x="100.531" y="191.96" font-family="-apple-system, Segoe UI, Helvetica Neue, Roboto, sans-serif" font-size="11" font-weight="400" font-style="normal" 
+ >dashed: the periodic orbit of the CR3BP</text>
+</g>
+</g>
+</svg>

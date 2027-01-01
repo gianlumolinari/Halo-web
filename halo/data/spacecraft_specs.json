@@ -1,0 +1,467 @@
+{
+ "artemis2": {
+  "size": "Crew module 5 m wide; solar array span 19 m",
+  "power": "4 solar array wings, 11 kW",
+  "propulsion": "Main engine 26.7 kN, 8 auxiliary, 24 RCS; 8.6 t of usable propellant",
+  "sources": [
+   "https://www.nasa.gov/wp-content/uploads/2015/06/fs-2014-08-004-jsc-orion_quickfacts-web.pdf",
+   "https://www.nasa.gov/wp-content/uploads/2023/03/Artemis20I20Reference20Guide_Inter.pdf",
+   "https://www.nasa.gov/reference/orion-fun-facts/"
+  ]
+ },
+ "artemis_themis": {
+  "size": "Body 84 × 84 × 51 cm, excluding booms and antenna",
+  "power": "Body-mounted solar arrays; observatory power 37 W",
+  "propulsion": "4 hydrazine thrusters; 49 kg propellant; total Δv 940 m/s",
+  "instruments": "5: FGM, SCM, ESA, SST, EFI (fields and particles)",
+  "sources": [
+   "https://eoportal.org/satellite-missions/themis"
+  ]
+ },
+ "bepicolombo": {
+  "size": "Stack 3.9 × 3.6 × 6.3 m; about 30 m span with arrays deployed",
+  "power": "Solar arrays on transfer module, up to 13 kW",
+  "propulsion": "4 T6 ion thrusters, max 250 mN with two; 1400 kg propellant in all",
+  "instruments": "16: 11 on MPO (e.g. BELA, SIMBIO-SYS), 5 on Mio (e.g. MGF, PWI)",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet",
+   "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Electric_blue_thrusters_propelling_BepiColombo_to_Mercury%20",
+   "https://www.eoportal.org/ftp/satellite-missions/b/BepiColombo_181021/BepiColombo.html"
+  ]
+ },
+ "capstone": {
+  "size": "12U CubeSat, about 34 × 34 × 64 cm",
+  "propulsion": "8 hydrazine thrusters of 0.25 N; over 200 m/s Δv",
+  "instruments": "CAPS navigation payload, colour camera, chip-scale atomic clock",
+  "sources": [
+   "https://eoportal.org/satellite-missions/capstone",
+   "https://www.nasa.gov/feature/ames/capstone-s-cubesat-prepares-for-lunar-flight"
+  ]
+ },
+ "cassini": {
+  "size": "6.7 m high, 4 m wide",
+  "power": "3 RTGs, 885 W at launch",
+  "propulsion": "2 main engines of 445 N (one spare); about 3.1 t propellant at launch",
+  "instruments": "12 on orbiter (e.g. ISS, VIMS, RADAR, MAG, INMS); 6 on Huygens",
+  "sources": [
+   "https://science.nasa.gov/mission/cassini/quick-facts",
+   "https://sci.esa.int/web/cassini-huygens/35026-engineering",
+   "https://esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_spacecraft"
+  ]
+ },
+ "dart": {
+  "size": "1.8 × 1.9 × 2.6 m; two roll-out arrays, each 8.5 m long",
+  "power": "Two roll-out solar arrays, 6.6 kW",
+  "propulsion": "Hydrazine thrusters, about 50 kg; NEXT-C ion engine demo, 60 kg xenon",
+  "instruments": "1: DRACO camera",
+  "sources": [
+   "https://www.nasa.gov/?p=264711",
+   "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test"
+  ]
+ },
+ "dawn": {
+  "size": "Body 1.64 × 1.27 × 1.77 m; 19.7 m span",
+  "power": "Solar arrays, more than 10 kW at 1 au",
+  "propulsion": "3 xenon ion thrusters, 19–91 mN; 425 kg xenon; 12 hydrazine 0.9 N",
+  "instruments": "3: framing camera, VIR spectrometer, GRaND",
+  "sources": [
+   "https://science.nasa.gov/mission/dawn/technology/spacecraft/",
+   "https://www.jpl.nasa.gov/news/press_kits/dawn-launch.pdf"
+  ]
+ },
+ "deep_impact": {
+  "size": "Flyby craft 3.3 × 1.7 × 2.3 m; impactor 1 m long, 1 m wide",
+  "power": "Flyby: 2.8 × 2.8 m solar panel, up to 92 W; impactor: battery",
+  "propulsion": "Hydrazine thrusters; fuel 86 kg (flyby) and 8 kg (impactor)",
+  "instruments": "Flyby: HRI (camera and IR spectrometer), MRI; impactor: ITS camera",
+  "sources": [
+   "https://www.jpl.nasa.gov/news/press_kits/deep-impact-launch.pdf"
+  ]
+ },
+ "equuleus": {
+  "size": "6U CubeSat, 10 × 20 × 30 cm",
+  "power": "Two deployable solar arrays",
+  "propulsion": "AQUARIUS water resistojet, 3.3 mN; about 77 m/s Δv",
+  "instruments": "3: PHOENIX (UV imager), DELPHINUS (camera), CLOTH (dust detector)",
+  "sources": [
+   "https://directory.eoportal.org/satellite-missions/equuleus"
+  ]
+ },
+ "euclid": {
+  "size": "About 4.5 m tall, 3.1 m in diameter; 1.2 m telescope",
+  "power": "Sunshield solar array, 1,780 to 2,430 W",
+  "propulsion": "Hydrazine 20 N thrusters; nitrogen cold gas (70 kg) for fine pointing",
+  "instruments": "2: visible imager (VIS), near-infrared spectro-photometer (NISP)",
+  "sources": [
+   "https://sci.esa.int/web/euclid/-/fact-sheet",
+   "https://arxiv.org/pdf/1610.05508"
+  ]
+ },
+ "europa_clipper": {
+  "size": "Body 3 × 4 × 4.7 m; 30.5 m span",
+  "power": "Solar arrays, about 700 W at Jupiter",
+  "propulsion": "24 engines; about 2,750 kg propellant",
+  "instruments": "9 science instruments, plus gravity and radio science",
+  "sources": [
+   "https://www.jpl.nasa.gov/press-kits/europa-clipper/quick-facts/",
+   "https://science.nasa.gov/mission/europa-clipper/spacecraft-meet-europa-clipper",
+   "https://www.jpl.nasa.gov/news/nasas-europa-clipper-gets-set-of-super-size-solar-arrays/"
+  ]
+ },
+ "gaia": {
+  "size": "About 10 m across with solar array deployed",
+  "power": "Solar array, up to 1910 W (end of life, worst case)",
+  "propulsion": "8 × 10 N bipropellant thrusters; cold gas micro-thrusters; 400 kg",
+  "instruments": "2 telescopes, one focal plane: astrometry, photometers, spectrometer",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_factsheet",
+   "https://sci.esa.int/web/gaia/40130-service-module",
+   "https://sci.esa.int/web/gaia/-/39993-spacecraft",
+   "https://sci.esa.int/web/gaia/-/40129-payload-module"
+  ]
+ },
+ "galileo": {
+  "size": "Orbiter 5.3 m high; 11 m magnetometer boom",
+  "power": "2 RTGs, 570 W at launch",
+  "propulsion": "400 N main engine, 12 × 10 N thrusters; 925 kg MMH/NTO propellant",
+  "instruments": "11 on orbiter (e.g. camera, NIMS, magnetometer); probe carried 7",
+  "sources": [
+   "https://science.nasa.gov/mission/galileo/"
+  ]
+ },
+ "genesis": {
+  "size": "Deck 2.3 × 2 m; solar array span 6.8 m",
+  "power": "Fixed solar arrays, up to 254 W just after launch",
+  "propulsion": "Hydrazine monopropellant thrusters; 142 kg fuel",
+  "instruments": "Collector arrays, ion concentrator, ion and electron monitors",
+  "sources": [
+   "https://www.jpl.nasa.gov/news/press_kits/genesislaunch.pdf",
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2001-034A"
+  ]
+ },
+ "hayabusa": {
+  "size": "Body 1.0 × 1.1 × 1.6 m; 5.7 m span",
+  "propulsion": "4 xenon microwave ion engines; about 24 mN combined maximum",
+  "instruments": "Cameras, near-IR and X-ray spectrometers, lidar; MINERVA rover",
+  "sources": [
+   "https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html",
+   "https://science.nasa.gov/mission/hayabusa/",
+   "https://www.hayabusa2.jaxa.jp/en/enjoy/material/press/Hayabusa2_Press20180607e.pdf"
+  ]
+ },
+ "hayabusa2": {
+  "size": "Body 1 × 1.6 × 1.25 m; 6 m paddle span",
+  "power": "Solar paddles, 2.6 kW at 1 au",
+  "propulsion": "4 ion engines, 3 used: up to 30 mN; 66 kg xenon; 12 RCS thrusters of 20 N",
+  "instruments": "ONC cameras, NIRS3, TIR, lidar; impactor, MINERVA-II, MASCOT",
+  "sources": [
+   "https://www.hayabusa2.jaxa.jp/en/enjoy/material/factsheet/FactSheet_en_v2.31s.pdf",
+   "https://www.hayabusa2.jaxa.jp/en/enjoy/material/press/Hayabusa2_Press20180607e.pdf",
+   "https://data.darts.isas.jaxa.jp/pub/pds4/data/hyb2/hyb2/document/paper/Mission-Overview_Watanabe_2017.pdf",
+   "https://global.jaxa.jp/projects/sas/hayabusa2/instruments.html"
+  ]
+ },
+ "hera": {
+  "size": "Body 1.6 m cube; array span 11.5 m",
+  "power": "Solar arrays, about 800 W in the most distant phases",
+  "propulsion": "Hydrazine system with propellant tanks and thrusters",
+  "instruments": "12 incl. CubeSats: framing cameras, TIRI, HyperScout H, laser altimeter",
+  "sources": [
+   "https://www.esa.int/Space_Safety/Hera/The_Hera_Spacecraft",
+   "https://esa.int/Space_Safety/Hera/Hera_Frequently_Asked_Questions",
+   "https://esa.int/Space_Safety/Hera/Instruments2",
+   "https://www.esa.int/Space_Safety/Hera/Spacecraft2"
+  ]
+ },
+ "hiten": {
+  "size": "Cylinder 1.4 m in diameter, 0.79 m high",
+  "power": "Body-mounted solar cells, 110 W",
+  "propulsion": "Hydrazine; 8 × 23 N and 4 × 3 N thrusters; 42 kg fuel",
+  "instruments": "Munich Dust Counter; optical navigation experiment",
+  "sources": [
+   "https://www.isas.jaxa.jp/en/missions/spacecraft/past/hiten.html",
+   "https://darts.isas.jaxa.jp/en/missions/hiten",
+   "https://big5.cctv.com/gate/big5/www.cctv.cn/english/special/Change1/20071020/101793.shtml"
+  ]
+ },
+ "hubble": {
+  "size": "13.3 m long, 4.3 m wide at the aft end; two 7.1 × 2.6 m arrays",
+  "power": "2 solar arrays, about 5,000 W",
+  "propulsion": "None; reaction wheels and magnetic torquers, no propellant",
+  "instruments": "WFC3, ACS, COS, STIS, Fine Guidance Sensors; NICMOS dormant",
+  "sources": [
+   "https://science.nasa.gov/wp-content/uploads/2023/04/hst_overview_fact_sheet.pdf",
+   "https://science.nasa.gov/mission/hubble/observatory/design/electrical-power/",
+   "https://science.nasa.gov/mission/hubble/observatory/design/pointing-control",
+   "https://science.nasa.gov/mission/hubble/observatory/design/instruments/"
+  ]
+ },
+ "iss": {
+  "size": "109 m end to end; pressurised modules 67 m long",
+  "power": "8 main solar arrays, 75 to 90 kW; roll-out arrays being added",
+  "propulsion": "Orbit reboosts by engines of Progress cargo ships docked to Zvezda",
+  "instruments": "Laboratory: research racks and external payload sites, e.g. AMS-02",
+  "sources": [
+   "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+   "https://www.nasa.gov/blogs/spacestation/2025/11/19/station-orbiting-higher-as-exercise-research-and-maintenance-continue/"
+  ]
+ },
+ "juice": {
+  "size": "Deployed 16.8 × 27.1 × 13.7 m; array span 27 m",
+  "power": "Solar arrays, 85 m², about 850 W",
+  "propulsion": "425 N main engine, MMH/MON; 3650 kg propellant",
+  "instruments": "10 instruments incl. RIME radar, J-MAG, RPWI, 3GM radio science",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_spacecraft_specs"
+  ]
+ },
+ "juno": {
+  "size": "Body 3.5 m high and wide; span about 20 m",
+  "power": "3 solar arrays, 18 kW at Earth, 400 W initially at Jupiter",
+  "propulsion": "645 N Leros-1b (hydrazine/NTO) main engine; 12 monopropellant thrusters",
+  "instruments": "10 incl. MWR, magnetometer, JIRAM, JADE, JEDI, Waves, UVS, JunoCam",
+  "sources": [
+   "https://science.nasa.gov/mission/juno/",
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-040A",
+   "http://www.jpl.nasa.gov/news/press_kits/juno/spacecraft/"
+  ]
+ },
+ "jwst": {
+  "size": "Sunshield 21.2 × 14.2 m",
+  "power": "Solar array, 2,000 W",
+  "propulsion": "Bipropellant thrusters of 22 N, hydrazine thrusters of 4 N; 301 kg",
+  "instruments": "4: NIRCam, NIRSpec, MIRI, FGS/NIRISS",
+  "sources": [
+   "https://science.nasa.gov/mission/webb/fact-sheet/",
+   "https://science.nasa.gov/mission/webb/science-overview/science-explainers/telescope-overview/",
+   "https://jwst-docs.stsci.edu/jwst-observatory-hardware/jwst-spacecraft-bus/jwst-propulsion",
+   "https://ntrs.nasa.gov/api/citations/20230009106/downloads/Design%20of%20JWST%20Final%20in%20Publication.pdf"
+  ]
+ },
+ "lisa_pathfinder": {
+  "size": "Science module 2.31 m across, 0.96 m high",
+  "power": "Solar array of 2.8 m², 650 W at end of life",
+  "propulsion": "450 N engine on jettisoned module; cold-gas and colloid microthrusters",
+  "instruments": "LISA Technology Package and NASA Disturbance Reduction System",
+  "sources": [
+   "https://cosmos.esa.int/web/lisa-pathfinder/the-spacecraft",
+   "https://blogs.esa.int/rocketscience/?p=2494"
+  ]
+ },
+ "lro": {
+  "size": "3.90 × 2.70 × 2.60 m at launch",
+  "power": "Solar array of 10.7 m², about 1,850 W at end of life",
+  "propulsion": "Hydrazine; 4 × 80 N and 8 × 20 N; 894 kg; about 1,300 m/s",
+  "instruments": "6 science instruments incl. LROC, LOLA, Diviner; plus Mini-RF demo",
+  "sources": [
+   "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/catalog/insthost.cat",
+   "https://science.nasa.gov/mission/lro/spacecraft-and-instruments/",
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2009-031A",
+   "https://en.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter"
+  ]
+ },
+ "lucy": {
+  "size": "Span about 15.8 m; two 7.3 m diameter arrays",
+  "power": "Solar arrays, 504 W at the farthest encounter",
+  "propulsion": "Bipropellant main engine, hydrazine thrusters; 438 kg fuel, 297 kg oxidizer",
+  "instruments": "L'LORRI, L'Ralph, L'TES, radio science, T2CAM tracking camera",
+  "sources": [
+   "https://science.nasa.gov/mission/lucy/spacecraft/",
+   "https://ntrs.nasa.gov/api/citations/20250001468/downloads/Lucy_Spacecraft_Chapter.pdf"
+  ]
+ },
+ "mars_express": {
+  "size": "Bus 1.5 × 1.8 × 1.4 m",
+  "power": "Solar arrays, 11.4 m², over 500 W at Mars aphelion",
+  "propulsion": "400 N main engine, eight 10 N thrusters; 427 kg propellant at launch",
+  "instruments": "7 orbiter instruments incl. HRSC, OMEGA, PFS; carried Beagle 2 lander",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/The_spacecraft",
+   "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express_factsheet",
+   "https://sci.esa.int/web/mars-express/-/47364-fact-sheet"
+  ]
+ },
+ "messenger": {
+  "size": "Body 1.27 × 1.42 × 1.85 m; array span about 6 m",
+  "power": "Solar arrays, 450 W nominal in Mercury orbit",
+  "propulsion": "645 N bipropellant engine, 14 small thrusters; 608 kg of propellant and helium",
+  "instruments": "7 plus radio science: MDIS, GRNS, XRS, MLA, MASCS, EPPS, MAG",
+  "sources": [
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2004-030A"
+  ]
+ },
+ "mmx": {
+  "size": "Three modules: propulsion, exploration, return",
+  "power": "High-efficiency thin-film solar cells",
+  "propulsion": "Chemical; propellant 1750 kg propulsion module, 1100 kg return module",
+  "instruments": "Cameras, MIRS, MEGANE, LIDAR, dust, ion, radiation sensors; Idefix rover",
+  "sources": [
+   "https://www.exploration.jaxa.jp/assets/img/program/Leaflet_MMX-e_A4.pdf"
+  ]
+ },
+ "mro": {
+  "size": "6.5 m tall, 13.6 m wide; 3 m dish antenna",
+  "power": "2 solar panels, 2,000 W at Mars' farthest distance from the Sun",
+  "propulsion": "Hydrazine; 6 × 170 N main, 6 × 22 N, 0.9 N units; 1,149 kg propellant",
+  "instruments": "6: cameras, imaging spectrometer, climate sounder, subsurface radar",
+  "sources": [
+   "https://www.jpl.nasa.gov/news/press_kits/mro-launch-Aug05.pdf"
+  ]
+ },
+ "near": {
+  "size": "Octagonal prism, about 1.7 m on a side",
+  "power": "4 solar panels, about 1800 W at 1 au, 400 W at 2.2 au",
+  "propulsion": "450 N bipropellant engine, 11 thrusters; 318 kg propellant; 1450 m/s",
+  "instruments": "Camera, IR spectrograph, X/gamma-ray spectrometer, laser altimeter, mag.",
+  "sources": [
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1996-008A",
+   "https://nssdc.gsfc.nasa.gov/planetary/near.html"
+  ]
+ },
+ "new_horizons": {
+  "size": "0.68 × 2.11 × 2.74 m triangle; 2.1 m dish",
+  "power": "1 RTG, about 240 W early in flight, about 200 W at Pluto",
+  "propulsion": "16 hydrazine thrusters (4.4 N, 0.8 N); 77 kg; about 290 m/s after launch",
+  "instruments": "7: LORRI, Ralph, Alice, REX, SWAP, PEPSSI, dust counter",
+  "sources": [
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2006-001A",
+   "https://www.nasa.gov/wp-content/uploads/2015/03/139889main_presskit12_05.pdf"
+  ]
+ },
+ "osiris": {
+  "size": "6.2 m with arrays; 2.43 × 2.43 m, 3.15 m high",
+  "power": "2 solar panels, 1,226 to 3,000 W depending on Sun distance",
+  "propulsion": "200 N hydrazine thrusters",
+  "instruments": "5: OCAMS cameras, OLA altimeter, OTES, OVIRS, REXIS",
+  "sources": [
+   "https://www.nasa.gov/wp-content/uploads/2016/06/osiris_rex_factsheet5-25.pdf",
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2016-055A"
+  ]
+ },
+ "parker": {
+  "size": "About 3 m tall, 1 m bus diameter; 2.3 m heat shield",
+  "power": "Actively cooled solar arrays, 388 W",
+  "propulsion": "12 hydrazine thrusters of 4.4 N; 130 kg hydrazine",
+  "instruments": "4 suites: FIELDS, IS☉IS, WISPR, SWEAP",
+  "sources": [
+   "https://www.nasa.gov/wp-content/uploads/2018/02/parkersolarprobe_presskit_august2018_final.pdf",
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2018-065A"
+  ]
+ },
+ "pioneer10": {
+  "size": "2.74 m dish antenna; 6.6 m magnetometer boom",
+  "power": "4 SNAP-19 RTGs, about 155 W at launch",
+  "propulsion": "Six 4.5 N hydrazine thrusters; 36 kg hydrazine",
+  "instruments": "Magnetometer; plasma, particle and meteoroid detectors; UV, IR; photopolarimeter",
+  "sources": [
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1972-012A",
+   "https://en.wikipedia.org/wiki/Pioneer_10"
+  ]
+ },
+ "psyche": {
+  "size": "24.76 × 7.34 m with arrays; bus 4.9 m tall",
+  "power": "Solar arrays, about 21 kW near Earth, 2.3 kW at the asteroid",
+  "propulsion": "4 Hall thrusters, up to 240 mN each; 1085 kg xenon; cold-gas thrusters",
+  "instruments": "3: multispectral imager, gamma-ray/neutron spectrometer, magnetometer",
+  "sources": [
+   "https://www.jpl.nasa.gov/press-kits/psyche/mission/spacecraft/",
+   "https://www.jpl.nasa.gov/press-kits/psyche/quick-facts/"
+  ]
+ },
+ "roman": {
+  "size": "Over 12.7 m long and 4.4 m wide deployed; 2.4 m mirror",
+  "power": "Solar array sun shield, six panels, about 4 kW",
+  "propulsion": "Hydrazine, two thruster types; fuel for at least 10 years",
+  "instruments": "2: Wide Field Instrument and Coronagraph Instrument",
+  "sources": [
+   "https://assets.science.nasa.gov/content/dam/science/missions/rst/education/aug%20Roman%20Press%20Kit-508compliant.pdf",
+   "https://science.nasa.gov/mission/roman-space-telescope/oss/",
+   "https://science.nasa.gov/mission/roman-space-telescope/observatory-technical/"
+  ]
+ },
+ "rosetta": {
+  "size": "Body 2.8 × 2.1 × 2.0 m; array span about 32 m",
+  "power": "Solar arrays, 850 W at 3.4 au, 395 W at 5.25 au",
+  "propulsion": "24 bipropellant 10 N thrusters; about 1,670 kg propellant",
+  "instruments": "11 orbiter instruments incl. ROSINA, COSIMA, MIRO, MIDAS; Philae lander",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/The_Rosetta_orbiter",
+   "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Rosetta_factsheet"
+  ]
+ },
+ "smart_1": {
+  "size": "1 m cube; 14 m span with solar panels deployed",
+  "power": "2 solar panels, 1,850 W at end of life",
+  "propulsion": "Xenon Hall thruster, about 0.07 N; 82 kg xenon",
+  "instruments": "Camera, infrared and X-ray spectrometers, plasma and radio experiments",
+  "sources": [
+   "https://www.esa.int/Enabling_Support/Operations/SMART-1",
+   "https://www.esa.int/Science_Exploration/Space_Science/SMART-1_factsheet",
+   "https://www.eoportal.org/satellite-missions/smart-1"
+  ]
+ },
+ "soho": {
+  "size": "4.3 × 2.7 × 3.7 m; 9.5 m span of solar array",
+  "power": "Solar arrays, 1,500 W",
+  "propulsion": "Hydrazine; two sets of eight thrusters",
+  "instruments": "12 instruments: coronagraphs, EUV imagers, helioseismology, particles",
+  "sources": [
+   "https://soho.nascom.nasa.gov/about/docs/SOHO_Fact_Sheet.pdf",
+   "https://sci.esa.int/web/soho/-/47368-fact-sheet",
+   "https://www.eoportal.org/satellite-missions/soho"
+  ]
+ },
+ "solar_orbiter": {
+  "size": "Body 2.5 × 3.1 × 2.7 m; 18 m with solar arrays deployed",
+  "power": "2 rotatable solar arrays, six panels of 2.1 × 1.2 m",
+  "propulsion": "Chemical thrusters, hydrazine and MON-3",
+  "instruments": "10: four in-situ and six remote-sensing",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet",
+   "https://sci.esa.int/web/solar-orbiter/44168-spacecraft",
+   "https://www.esa.int/ESA_Multimedia/Images/2020/01/Solar_Orbiter_fuelling"
+  ]
+ },
+ "stardust": {
+  "size": "Bus 1.7 × 0.66 × 0.66 m; solar arrays 4.8 m tip to tip",
+  "power": "Solar arrays, 170 to 800 W depending on distance from the Sun",
+  "propulsion": "Hydrazine; 8 × 4.4 N and 8 × 0.9 N thrusters; 85 kg propellant",
+  "instruments": "Dust collector, dust analyser, dust flux monitor, navigation camera",
+  "sources": [
+   "https://www.jpl.nasa.gov/news/press_kits/stardust.pdf",
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1999-003A"
+  ]
+ },
+ "tess": {
+  "size": "3.9 × 1.2 × 1.5 m deployed",
+  "power": "2 solar array wings, 400 W at end of life",
+  "propulsion": "4 hydrazine thrusters",
+  "instruments": "4 wide-field CCD cameras",
+  "sources": [
+   "https://www.eoportal.org/satellite-missions/tess",
+   "https://tess.mit.edu/science/"
+  ]
+ },
+ "ulysses": {
+  "size": "Body 3.2 × 3.3 × 2.1 m; 1.65 m antenna; 5.6 m radial boom",
+  "power": "1 RTG, 283 W at the start of the mission",
+  "propulsion": "Hydrazine; 8 thrusters of 2 N; 33.5 kg propellant",
+  "instruments": "12 investigations: magnetometers, solar wind, particles, radio, dust",
+  "sources": [
+   "https://www.cosmos.esa.int/web/ulysses/datasheet",
+   "https://www.cosmos.esa.int/web/ulysses/spacecraft",
+   "https://www.eoportal.org/satellite-missions/ulysses"
+  ]
+ },
+ "voyager": {
+  "size": "Bus 1.78 m across, 0.47 m high; 3.66 m antenna; 13 m mag. boom",
+  "power": "3 RTGs, about 470 W at launch",
+  "propulsion": "Hydrazine; 16 thrusters of 0.889 N; 104 kg at launch",
+  "instruments": "10 instruments: cameras, spectrometers, magnetometers, particle sensors",
+  "sources": [
+   "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-084A",
+   "https://ntrs.nasa.gov/api/citations/19810001583/downloads/19810001583.pdf",
+   "https://science.nasa.gov/mission/voyager/instruments/"
+  ]
+ }
+}

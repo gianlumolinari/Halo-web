@@ -1,0 +1,183 @@
+[
+ {
+  "name": "James Webb Space Telescope",
+  "id": -170,
+  "file": "horizons_170.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (6 h steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 25 Dec 2021; transfer to and halo orbit about Sun-Earth L2.",
+  "size": 1292288,
+  "sha256": "b69f982c84008cbe3dfc39d5e4f76f27a06cb7c6598c1a56a96b0d0d50c8eeab",
+  "coverage": [
+   693748800.0,
+   946728000.0
+  ],
+  "horizons": [
+   "2021-12-26",
+   "2030-01-01",
+   "6 h"
+  ]
+ },
+ {
+  "name": "JUICE",
+  "id": -28,
+  "file": "juice_orbc_000120_230414_310721_v01.bsp",
+  "source": "mission SPK (ESA SPICE service): https://spiftp.esac.esa.int/data/SPICE/JUICE/kernels/spk/juice_orbc_000120_230414_310721_v01.bsp",
+  "note": "Launched 14 Apr 2023; Earth-Moon flyby 2024, Venus 2025, Earth 2026 and 2029, Jupiter arrival 2031.",
+  "size": 17596416,
+  "sha256": "27b6905d389d696e26cd78858b97f7d65e18536194e004e21794f1788d8b3a95",
+  "coverage": [
+   734748206.8426328,
+   995653733.074249
+  ]
+ },
+ {
+  "name": "Hera",
+  "id": -91,
+  "file": "hera_flp_000007_241007_270430_v02.bsp",
+  "source": "mission SPK (ESA SPICE service): https://spiftp.esac.esa.int/data/SPICE/HERA/kernels/spk/hera_flp_000007_241007_270430_v02.bsp",
+  "note": "Launched 7 Oct 2024; Mars flyby March 2025; arrival at Didymos-Dimorphos (DART impact site) early 2027.",
+  "size": 7269376,
+  "sha256": "46f660c89a0a11511859706f8cf4afca3aa9d943d003523dca9732a473e6060f",
+  "coverage": [
+   781589304.5213434,
+   862353669.185495
+  ],
+  "url": "https://spiftp.esac.esa.int/data/SPICE/HERA/kernels/spk/hera_flp_000007_241007_270430_v02.bsp"
+ },
+ {
+  "name": "BepiColombo",
+  "id": -121,
+  "file": "bc_mpo_fcp_00250_20181020_20270411_v02.bsp",
+  "source": "mission SPK (ESA SPICE service): https://spiftp.esac.esa.int/data/SPICE/BEPICOLOMBO/kernels/spk/bc_mpo_fcp_00250_20181020_20270411_v02.bsp",
+  "note": "Launched 20 Oct 2018; Earth, Venus and six Mercury flybys before Mercury orbit insertion.",
+  "size": 67248128,
+  "sha256": "933d5d7a98c75ab69d1cf6c6af2d2e846d3ad2f5419326be5d6de3697ed8bd84",
+  "coverage": [
+   593273608.7193949,
+   860673669.1855454
+  ],
+  "url": "https://spiftp.esac.esa.int/data/SPICE/BEPICOLOMBO/kernels/spk/bc_mpo_fcp_00250_20181020_20270411_v02.bsp"
+ },
+ {
+  "name": "Voyager 1",
+  "id": -31,
+  "file": "horizons_31.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (2 d steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 5 Sep 1977; Jupiter 1979, Saturn 1980; in interstellar space since 2012.",
+  "size": 575488,
+  "sha256": "1665edaed11e98363ebfa7c005dd971da0b11fb92302ef3e8ca6b3541cb3682e",
+  "coverage": [
+   -704376000.0,
+   946728000.0
+  ]
+ },
+ {
+  "name": "New Horizons",
+  "id": -98,
+  "file": "horizons_98.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (1 d steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 19 Jan 2006; Jupiter flyby 2007, Pluto 2015, Arrokoth 2019.",
+  "size": 514048,
+  "sha256": "fd052334bd8f045a966366eb5040d573b857231594de9f4f084fc4086069aa89",
+  "coverage": [
+   190987200.0,
+   946728000.0
+  ]
+ },
+ {
+  "name": "Parker Solar Probe",
+  "id": -96,
+  "file": "horizons_96.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (12 h steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 12 Aug 2018; seven Venus flybys lowering perihelion to 9.86 solar radii.",
+  "size": 729088,
+  "sha256": "a474d0e140bbdc3356e5961114774a6619842ca2409d07d7ddd62d246c3d5d61",
+  "coverage": [
+   587390400.0,
+   946728000.0
+  ],
+  "horizons": [
+   "2018-08-13",
+   "2030-01-01",
+   "12 h"
+  ]
+ },
+ {
+  "name": "Lucy",
+  "id": -49,
+  "file": "horizons_49.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (1 d steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 16 Oct 2021; Earth flybys, Dinkinesh 2023, Donaldjohanson 2025, Jupiter Trojans 2027-2033.",
+  "size": 345088,
+  "sha256": "b5ef421e8f02aece057b90aa5bb56fe56e0ba0f99b699f4dc943326fe5ca526b",
+  "coverage": [
+   687700800.0,
+   1046520000.0
+  ]
+ },
+ {
+  "name": "OSIRIS-REx / OSIRIS-APEX",
+  "id": -64,
+  "file": "horizons_64.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (1 d steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 8 Sep 2016; Bennu 2018-2021; sample return Sep 2023; to Apophis in 2029 as OSIRIS-APEX.",
+  "size": 456704,
+  "sha256": "259493d962ee7e4cc37d900b8787e8a22911b25be0ad5b76b313e3387d461bf0",
+  "coverage": [
+   526651200.0,
+   946641600.0
+  ]
+ },
+ {
+  "name": "Genesis",
+  "id": -47,
+  "file": "horizons_47.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (6 h steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 8 Aug 2001; Sun-Earth L1 halo with heteroclinic return via L2 (Koon-Lo-Marsden-Ross dynamical systems design); sample return 8 Sep 2004.",
+  "size": 599040,
+  "sha256": "4d082c588cc510234d1bbc7836dd998694e92356cb3a05f84f729b9d4dc93625",
+  "coverage": [
+   50846400.0,
+   147960000.0
+  ],
+  "ended": true,
+  "horizons": [
+   "2001-08-12",
+   "2004-09-09",
+   "6 h"
+  ]
+ },
+ {
+  "name": "Gaia",
+  "id": -123,
+  "file": "gaia_flp_20131219_21250328_v01.bsp",
+  "source": "mission SPK (ESA SPICE service): https://spiftp.esac.esa.int/data/SPICE/GAIA/kernels/spk/gaia_flp_20131219_21250328_v01.bsp",
+  "note": "Launched 19 Dec 2013; Lissajous orbit about Sun-Earth L2 (ESA astrometry mission).",
+  "size": 158023680,
+  "sha256": "ced2c1aea6fff8f47f27bce943e694280259efa1e2ac758ece558e7199c17fbf",
+  "coverage": [
+   440718926.76100004,
+   3952097640.0
+  ],
+  "url": "https://spiftp.esac.esa.int/data/SPICE/GAIA/kernels/spk/gaia_flp_20131219_21250328_v01.bsp"
+ },
+ {
+  "name": "CAPSTONE",
+  "id": -1176,
+  "file": "horizons_1176.bsp",
+  "source": "JPL Horizons state vectors written to a local SPK type 13 (3 h steps; 10 min within 2 d of inner-planet and lunar encounters, 1 h within 6 d of outer-planet ones)",
+  "note": "Launched 28 Jun 2022; Earth-Moon near-rectilinear halo orbit (9:2 synodic resonance; Gateway pathfinder; mission ended Jul 2026).",
+  "size": 7114752,
+  "sha256": "8d917e7c3f2acd7733929f893832c44307156909efdbb1c4d5983d9cd96e4450",
+  "coverage": [
+   709732800.0,
+   838468800.0
+  ],
+  "ended": true,
+  "horizons": [
+   "2022-06-29",
+   "2026-07-28",
+   "3 h"
+  ]
+ }
+]

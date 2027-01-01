@@ -1,0 +1,23 @@
+{
+  "case": "Planar L1-L2 heteroclinic connection, Sun-Jupiter PCR3BP, section x = 1 - mu (J region, y > 0 side)",
+  "sources": {
+    "chaos2000": "Koon, Lo, Marsden, Ross (2000), Heteroclinic connections between periodic orbits and resonance transitions in celestial mechanics, Chaos 10(2): Sec. 3.5, preprint pp. 32-33, Figure 3.13(b) (PDF page 33); Jacobi integral C = -2E with Omega including mu(1-mu)/2, eq. (2.5), preprint p. 10",
+    "book2022": "Koon, Lo, Marsden, Ross, Dynamical Systems, the Three-Body Problem and Space Mission Design (2022 edition): Sec. 3.5, pp. 76-77, Figure 3.5.1(b) (PDF page 88), same figure and axes; states the energy as e = -1.5185"
+  },
+  "mu": 9.537e-4,
+  "C_klmr": 3.037,
+  "jacobi_offset": "C_klmr = C_mdapp + mu (1 - mu); halo's Jacobi omits the constant mu(1-mu) term",
+  "first_pair": [2, 2],
+  "first_pair_note": "minimum (q, p) with a transversal intersection is (2, 2), two points near y = 0.042 (text of both sources)",
+  "digitised": {
+    "method": "Figure 3.13(b) of the Chaos preprint rendered at 300 dpi with pdftoppm; axes calibrated on the grid lines (8125 px per unit of y, 498.75 px per unit of ydot); points are centroids of the two black markers; curve extents are the extreme red (unstable, L1) and green (stable, L2) pixels on each side of y = 0",
+    "uncertainty": {"y": 4e-4, "ydot": 8e-3, "note": "marker radius about 3 px plus 1 px of calibration; curve extents to about 2 px"},
+    "points": [[0.04221, -0.0132], [0.04117, -0.0622]],
+    "extents": {
+      "u1": {"y": [-0.0282, -0.0010], "ydot": [0.042, 0.818]},
+      "u2": {"y": [0.0015, 0.0468], "ydot": [-0.068, 0.816]},
+      "s1": {"y": [-0.0256, -0.0036], "ydot": [-0.417, -0.060]},
+      "s2": {"y": [0.0053, 0.0450], "ydot": [-0.415, 0.006]}
+    }
+  }
+}
