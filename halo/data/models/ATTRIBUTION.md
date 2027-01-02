@@ -33,11 +33,18 @@ All `.npz` 3D triangle meshes and embedded flight textures in this directory are
   repository above)
 - `artemis_themis.npz` — NASA 3D Resources: THEMIS / ARTEMIS spacecraft (public domain, NASA/UC Berkeley)
 
-## Drawn by Halo
+## NASA's Eyes on the Solar System
 
-Hera, JUICE, Euclid, Hayabusa, Hayabusa2, MMX, Mars Express, BepiColombo, EQUULEUS, CAPSTONE, Hiten, Genesis, Gaia and the
-6U CubeSat are simplified models built from basic shapes in `gui/spacecraft_models.py`. The rockets are drawn in the same
-way in `gui/rockets.py`, to the published heights and diameters.
+`artemis2.npz`, `capstone.npz`, `cubesat_6u.npz` (MarCO), `dart.npz`, `euclid.npz`, `hayabusa2.npz`, `juice.npz`, `lucy.npz`, `mars_express.npz`,
+`psyche.npz`, `soho.npz`: the models of NASA/JPL-Caltech at https://eyes.nasa.gov/apps/solar-system, converted by `tools/glb_to_npz.py`. NASA's
+guidelines for its images and media allow the use of its 3D models for education, information, computer simulations and web pages, with NASA named
+as the source and without implying an endorsement: https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+## Built for Halo
+
+BepiColombo, EQUULEUS, Gaia, Genesis, Hayabusa, Hera, Hiten and MMX are built by `tools/make_spacecraft.py` from the published dimensions and after
+official pictures; the file names them. No official model of these eight was found that may be passed on. The rockets are drawn in
+`gui/rockets.py`, to the published heights and diameters.
 
 ## Not included: models of the European Space Agency
 

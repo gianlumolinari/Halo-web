@@ -19,7 +19,7 @@ WebAssembly. All computations run on the computer of the visitor; sessions and s
 
 - Look-ups of new objects at JPL Horizons and in the JPL Small-Body Database are not available, because these services do not accept
   requests from web pages. The bodies, orbits and trajectories contained in Halo are available.
-- ESA's detailed spacecraft models may not be redistributed; simplified models are shown for these spacecraft.
+- ESA's detailed spacecraft models may not be redistributed. NASA's models, or models built after official pictures, are shown instead.
 - Animations are saved as GIF, not as MP4.
 - Where a browser does not allow shared memory, as in some private windows, computations use one processor core and take longer.
 
