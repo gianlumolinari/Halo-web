@@ -13,6 +13,8 @@ NumPy, SciPy and SpiceyPy are repackaged without their tests, and some parts of 
 
 The ephemeris DE440s, the leap seconds and the planetary constants are kernels of NAIF (NASA/JPL). DE440s is cut into parts by date with SPICE's own routine; its records are not changed.
 
+The positions of the moons of Jupiter, Saturn, Neptune and Pluto from 2026 to 2035 are state vectors of the JPL Horizons system (ssd.jpl.nasa.gov), stored as SPK files.
+
 ## KaTeX
 
 ```
